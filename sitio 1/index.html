@@ -1,0 +1,979 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+    <meta name="description" content="Farmacia V19 - Medicamentos en minutos sin salir de casa. Pedidos por WhatsApp con respuesta en 3 minutos. Antigripal, ibuprofeno, vitaminas y más. ¡25% OFF!">
+    <meta name="keywords" content="farmacia, medicamentos, pedidos por WhatsApp, farmacia Nicaragua, antigripal, ibuprofeno, vitamina C">
+    <meta name="author" content="Farmacia V19">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph / Social Media -->
+    <meta property="og:title" content="Farmacia V19 - Medicamentos en minutos sin salir de casa">
+    <meta property="og:description" content="Pedidos por WhatsApp. Antigripal, ibuprofeno, vitaminas y más. Entrega rápida con 25% OFF en productos seleccionados.">
+    <meta property="og:image" content="https://farmaciav19.com/og-imag2.jpeg">
+    <meta property="og:url" content="https://farmaciav19.com">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_NI">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Farmacia V19 - Medicamentos en minutos sin salir de casa">
+    <meta name="twitter:description" content="Pedidos por WhatsApp. Respuesta en 3 minutos. ¡25% OFF!">
+    
+    <title>Farmacia V19 | Medicamentos en minutos sin salir de casa</title>
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Open Sans', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #FFFFFF;
+            color: #333333;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* Importar tipografías */
+        @import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;500;600;700&family=Poppins:wght@500;600;700;800&family=Montserrat:wght@500;600;700&display=swap');
+
+        /* Contenedor principal */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* Secciones */
+        section {
+            padding: 60px 0;
+            border-bottom: 1px solid #F0F0F0;
+        }
+
+        section:last-child {
+            border-bottom: none;
+        }
+
+        /* Títulos */
+        h1, h2, h3, .btn, .nav-link {
+            font-family: 'Poppins', sans-serif;
+        }
+
+        h1 {
+            font-size: 42px;
+            font-weight: 700;
+            line-height: 1.2;
+            margin-bottom: 20px;
+            color: #1B5E20;
+        }
+
+        h2 {
+            font-size: 32px;
+            font-weight: 700;
+            margin-bottom: 16px;
+            color: #1B5E20;
+            text-align: center;
+        }
+
+        h3 {
+            font-size: 20px;
+            font-weight: 600;
+            margin-bottom: 12px;
+            color: #2E7D32;
+        }
+
+        .section-subtitle {
+            text-align: center;
+            font-size: 18px;
+            color: #666666;
+            margin-bottom: 48px;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        /* Botones */
+        .btn {
+            display: inline-block;
+            padding: 14px 32px;
+            font-size: 16px;
+            font-weight: 600;
+            text-align: center;
+            text-decoration: none;
+            border-radius: 50px;
+            transition: all 0.3s ease;
+            cursor: pointer;
+            font-family: 'Montserrat', sans-serif;
+            border: none;
+        }
+
+        .btn-primary {
+            background-color: #2E7D32;
+            color: white;
+            box-shadow: 0 4px 12px rgba(46, 125, 50, 0.25);
+        }
+
+        .btn-primary:hover {
+            background-color: #1B5E20;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 16px rgba(46, 125, 50, 0.35);
+        }
+
+        .btn-whatsapp {
+            background-color: #25D366;
+            color: white;
+            box-shadow: 0 4px 12px rgba(37, 211, 102, 0.25);
+        }
+
+        .btn-whatsapp:hover {
+            background-color: #128C7E;
+            transform: translateY(-2px);
+        }
+
+        .btn-outline {
+            background-color: transparent;
+            color: #2E7D32;
+            border: 2px solid #2E7D32;
+        }
+
+        .btn-outline:hover {
+            background-color: #2E7D32;
+            color: white;
+            transform: translateY(-2px);
+        }
+
+        /* Hero mejorado */
+        .hero {
+            background: linear-gradient(135deg, #F8F9FA 0%, #E8F5E9 100%);
+            padding: 80px 0;
+            border-bottom: none;
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 48px;
+            align-items: center;
+        }
+
+        .hero-content h1 {
+            font-size: 44px;
+            margin-bottom: 20px;
+            line-height: 1.2;
+        }
+
+        .hero-content p {
+            font-size: 18px;
+            color: #555555;
+            margin-bottom: 24px;
+            line-height: 1.5;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 16px;
+            flex-wrap: wrap;
+            margin-bottom: 24px;
+        }
+
+        .hero-image img {
+            width: 100%;
+            border-radius: 24px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        }
+
+        /* Social Proof Bar */
+        .social-proof {
+            background-color: #F0F7F0;
+            padding: 20px 0;
+            border-bottom: 1px solid #E0E0E0;
+        }
+
+        .proof-items {
+            display: flex;
+            justify-content: center;
+            gap: 48px;
+            flex-wrap: wrap;
+            text-align: center;
+        }
+
+        .proof-item {
+            text-align: center;
+        }
+
+        .proof-number {
+            font-size: 28px;
+            font-weight: 800;
+            color: #2E7D32;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        .proof-label {
+            color: #666;
+            font-size: 14px;
+        }
+
+        /* Grid de beneficios */
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 32px;
+            margin-top: 48px;
+        }
+
+        .benefit-card {
+            text-align: center;
+            padding: 24px 16px;
+            background: white;
+            border-radius: 16px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+            transition: transform 0.3s ease;
+        }
+
+        .benefit-card:hover {
+            transform: translateY(-4px);
+        }
+
+        .benefit-icon {
+            font-size: 48px;
+            margin-bottom: 16px;
+        }
+
+        .benefit-card h4 {
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 8px;
+            color: #1B5E20;
+        }
+
+        .benefit-card p {
+            font-size: 14px;
+            color: #666666;
+        }
+
+        /* Sección Problema (empática) */
+        .problem-section {
+            background: linear-gradient(135deg, #FFF8E1 0%, #FFE0B2 100%);
+        }
+
+        .pain-points {
+            max-width: 500px;
+            margin: 32px auto;
+        }
+
+        .pain-point {
+            background: white;
+            padding: 20px;
+            border-radius: 16px;
+            margin-bottom: 16px;
+            text-align: center;
+            font-size: 18px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        }
+
+        .solution-title {
+            font-size: 22px;
+            font-weight: 700;
+            color: #2E7D32;
+            text-align: center;
+            margin-top: 32px;
+        }
+
+        /* Productos con imagen */
+        .products-showcase {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 32px;
+        }
+
+        .products-image {
+            max-width: 100%;
+            border-radius: 24px;
+            box-shadow: 0 8px 24px rgba(0,0,0,0.12);
+            transition: transform 0.3s ease;
+        }
+
+        .products-image:hover {
+            transform: scale(1.02);
+        }
+
+        .product-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 16px;
+            width: 100%;
+            margin-top: 24px;
+        }
+
+        .product-tag {
+            background-color: #E8F5E9;
+            color: #2E7D32;
+            padding: 12px 16px;
+            border-radius: 12px;
+            text-align: center;
+            font-weight: 600;
+            font-size: 14px;
+        }
+
+        /* Promoción destacada */
+        .promo-box {
+            background: linear-gradient(135deg, #2E7D32 0%, #1B5E20 100%);
+            color: white;
+            text-align: center;
+            padding: 48px 32px;
+            border-radius: 24px;
+            box-shadow: 0 8px 24px rgba(46, 125, 50, 0.3);
+        }
+
+        .promo-box h3 {
+            color: white;
+            font-size: 32px;
+            margin-bottom: 16px;
+        }
+
+        .discount {
+            font-size: 48px;
+            font-weight: 800;
+            display: block;
+            margin: 16px 0;
+        }
+
+        /* Pasos */
+        .steps {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 48px;
+            margin: 48px 0;
+        }
+
+        .step {
+            text-align: center;
+            flex: 1;
+            min-width: 180px;
+        }
+
+        .step-number {
+            background-color: #2E7D32;
+            color: white;
+            width: 56px;
+            height: 56px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            font-weight: 700;
+            font-family: 'Poppins', sans-serif;
+            margin: 0 auto 16px;
+            box-shadow: 0 4px 12px rgba(46, 125, 50, 0.3);
+        }
+
+        /* Testimonios */
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 32px;
+            margin-top: 48px;
+        }
+
+        .testimonial-card {
+            background: white;
+            padding: 28px;
+            border-radius: 20px;
+            box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+            text-align: center;
+        }
+
+        .testimonial-text {
+            font-size: 16px;
+            color: #555555;
+            margin-bottom: 16px;
+            font-style: italic;
+            line-height: 1.5;
+        }
+
+        .testimonial-author {
+            font-weight: 700;
+            color: #2E7D32;
+        }
+
+        .stars {
+            color: #FFC107;
+            font-size: 18px;
+            margin-bottom: 12px;
+        }
+
+        /* Formulario (solo 2 campos) */
+        .form-section {
+            background-color: #F5F5F5;
+        }
+
+        .simple-form {
+            max-width: 500px;
+            margin: 0 auto;
+        }
+
+        .simple-form input {
+            width: 100%;
+            padding: 14px;
+            margin-bottom: 12px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            font-size: 16px;
+            font-family: inherit;
+        }
+
+        .simple-form button {
+            width: 100%;
+        }
+
+        .form-note {
+            font-size: 12px;
+            text-align: center;
+            margin-top: 16px;
+            color: #999;
+        }
+
+        /* FAQ */
+        .faq-grid {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .faq-item {
+            margin-bottom: 24px;
+            border-bottom: 1px solid #E0E0E0;
+            padding-bottom: 20px;
+        }
+
+        .faq-question {
+            font-weight: 700;
+            font-size: 18px;
+            color: #1B5E20;
+            margin-bottom: 10px;
+            cursor: pointer;
+        }
+
+        .faq-answer {
+            color: #666666;
+            line-height: 1.5;
+        }
+
+        /* Contacto */
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 32px;
+            margin-top: 48px;
+        }
+
+        .contact-card {
+            background: white;
+            padding: 32px;
+            border-radius: 20px;
+            text-align: center;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+        }
+
+        .contact-icon {
+            font-size: 48px;
+            margin-bottom: 16px;
+        }
+
+        .contact-number {
+            font-size: 24px;
+            font-weight: 700;
+            color: #2E7D32;
+            margin: 16px 0;
+        }
+
+        /* Botón flotante WhatsApp */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background-color: #25D366;
+            color: white;
+            width: 64px;
+            height: 64px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 36px;
+            text-decoration: none;
+            box-shadow: 0 4px 16px rgba(0,0,0,0.25);
+            transition: all 0.3s ease;
+            z-index: 1000;
+            animation: pulse 2s infinite;
+        }
+
+        .whatsapp-float:hover {
+            transform: scale(1.1);
+            background-color: #128C7E;
+        }
+
+        @keyframes pulse {
+            0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.5); }
+            70% { box-shadow: 0 0 0 15px rgba(37, 211, 102, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+        }
+
+        /* Sticky CTA para móvil */
+        .sticky-cta {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: white;
+            padding: 12px 20px;
+            box-shadow: 0 -2px 10px rgba(0,0,0,0.1);
+            display: none;
+            z-index: 999;
+            border-top: 1px solid #E0E0E0;
+        }
+
+        .sticky-cta .btn {
+            width: 100%;
+            text-align: center;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #1B5E20;
+            color: white;
+            text-align: center;
+            padding: 40px 0;
+        }
+
+        footer p {
+            opacity: 0.9;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            section {
+                padding: 48px 0;
+            }
+
+            h1 {
+                font-size: 32px;
+            }
+
+            h2 {
+                font-size: 26px;
+            }
+
+            .hero-grid {
+                grid-template-columns: 1fr;
+                gap: 32px;
+            }
+
+            .hero-content h1 {
+                font-size: 32px;
+            }
+
+            .hero-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .btn {
+                width: 100%;
+                max-width: 280px;
+                padding: 12px 24px;
+            }
+
+            .proof-items {
+                gap: 24px;
+            }
+
+            .proof-number {
+                font-size: 22px;
+            }
+
+            .promo-box h3 {
+                font-size: 24px;
+            }
+
+            .discount {
+                font-size: 36px;
+            }
+
+            .steps {
+                gap: 24px;
+            }
+
+            .whatsapp-float {
+                width: 56px;
+                height: 56px;
+                font-size: 32px;
+                bottom: 20px;
+                right: 20px;
+            }
+
+            .sticky-cta {
+                display: block;
+            }
+
+            body {
+                padding-bottom: 70px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .container {
+                padding: 0 16px;
+            }
+
+            h1 {
+                font-size: 28px;
+            }
+
+            h2 {
+                font-size: 24px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Botón flotante WhatsApp -->
+    <a href="https://wa.me/50582087396?text=Hola%20Farmacia%20V19%2C%20quiero%20hacer%20un%20pedido" 
+       class="whatsapp-float" 
+       target="_blank"
+       rel="noopener noreferrer">
+        💬
+    </a>
+
+    <!-- Sticky CTA para móvil -->
+    <div class="sticky-cta">
+        <a href="https://wa.me/50582087396?text=Hola%20Farmacia%20V19%2C%20quiero%20hacer%20un%20pedido" 
+           class="btn btn-whatsapp" 
+           target="_blank"
+           rel="noopener noreferrer">
+           📲 Pedir ahora por WhatsApp
+        </a>
+    </div>
+
+    <!-- Hero mejorado (Above the fold) -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-grid">
+                <div class="hero-content">
+                    <h1>Medicamentos en minutos sin salir de casa</h1>
+                    <p>Antigripal, ibuprofeno, vitaminas y más. Escríbenos por WhatsApp y recibe atención en menos de <strong>5 minutos</strong>.</p>
+                    <div class="hero-buttons">
+                        <a href="https://wa.me/50582087396?text=Hola%20Farmacia%20V19%2C%20quiero%20hacer%20un%20pedido" 
+                           class="btn btn-whatsapp" 
+                           target="_blank"
+                           rel="noopener noreferrer">
+                           📲 Pedir ahora por WhatsApp
+                        </a>
+                        <a href="#promociones" class="btn btn-outline">
+                           🔍 Ver promociones 25% OFF
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <img src="imag2.jpeg" loading="eager">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Proof Bar -->
+    <div class="social-proof">
+        <div class="container">
+            <div class="proof-items">
+                <div class="proof-item">
+                    <div class="proof-number">500+</div>
+                    <div class="proof-label">Familias confían en nosotros</div>
+                </div>
+                <div class="proof-item">
+                    <div class="proof-number">3 min</div>
+                    <div class="proof-label">Tiempo promedio de respuesta</div>
+                </div>
+                <div class="proof-item">
+                    <div class="proof-number">25% OFF</div>
+                    <div class="proof-label">En productos seleccionados</div>
+                </div>
+                <div class="proof-item">
+                    <div class="proof-number">⭐ 4.9</div>
+                    <div class="proof-label">Calificación de clientes</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Sección Problema (Empatía) -->
+    <section class="problem-section">
+        <div class="container">
+            <h2 style="color: #E65100;">¿Te identificas con esto?</h2>
+            <div class="pain-points">
+                <div class="pain-point">⏰ Esperar 30+ minutos en la farmacia</div>
+                <div class="pain-point">🔍 Llegar y que no tengan tu medicamento</div>
+                <div class="pain-point">💰 Perder tiempo comparando precios</div>
+            </div>
+            <p class="solution-title">En Farmacia V19 es diferente.</p>
+        </div>
+    </section>
+
+    <!-- Beneficios -->
+    <section>
+        <div class="container">
+            <h2>¿Por qué elegir Farmacia V19?</h2>
+            <p class="section-subtitle">Trabajamos para brindarte confianza, comodidad y bienestar en cada compra.</p>
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon">⚡</div>
+                    <h4>Atención rápida</h4>
+                    <p>Respuesta en minutos, sin esperas</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">💊</div>
+                    <h4>Productos confiables</h4>
+                    <p>Calidad certificada para tu salud</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">📱</div>
+                    <h4>Pedidos por WhatsApp</h4>
+                    <p>Fácil, rápido y desde casa</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">💰</div>
+                    <h4>Precios accesibles</h4>
+                    <p>Para el cuidado de toda tu familia</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">🤝</div>
+                    <h4>Atención amable</h4>
+                    <p>Trato profesional y cercano</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Productos con imagen -->
+    <section>
+        <div class="container">
+            <h2>Todo lo que necesitas en un solo lugar</h2>
+            <p class="section-subtitle">Medicamentos, vitaminas, cuidado personal y más para toda la familia</p>
+            
+            <div class="products-showcase">
+                <img src="imag.jpeg" alt="Productos Farmacia V19 - Antigripal, Ibuprofeno, Vitamina C, Crema humectante, Alcohol" class="products-image" loading="lazy">
+                
+                <div class="product-list">
+                    <div class="product-tag">🌙 Antigripal Día y Noche</div>
+                    <div class="product-tag">💊 Ibuprofeno 400 mg</div>
+                    <div class="product-tag">🍊 Vitamina C 1000mg + Zinc</div>
+                    <div class="product-tag">🧴 Crema Humectante</div>
+                    <div class="product-tag">🧪 Alcohol Antiséptico 70%</div>
+                </div>
+            </div>
+            
+            <div style="text-align: center; margin-top: 40px;">
+                <a href="https://wa.me/50584243472?text=Hola%2C%20quiero%20consultar%20disponibilidad%20de%20productos" 
+                   class="btn btn-primary" 
+                   target="_blank"
+                   rel="noopener noreferrer">
+                   💬 Consultar disponibilidad
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Promoción con 25% OFF -->
+    <section id="promociones">
+        <div class="container">
+            <div class="promo-box">
+                <h3>🎁 Descuentos especiales</h3>
+                <span class="discount">¡Hasta 25% OFF!</span>
+                <p>en medicamentos seleccionados</p>
+                <p style="font-size: 16px;">¡Visítanos hoy y aprovecha nuestras promociones!</p>
+                <a href="https://wa.me/50582087396?text=Hola%2C%20quiero%20saber%20las%20promociones%20del%2025%25" 
+                   class="btn btn-whatsapp" 
+                   target="_blank"
+                   rel="noopener noreferrer">
+                   🔍 Consultar promociones
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cómo funciona (3 pasos) -->
+    <section>
+        <div class="container">
+            <h2>📲 Cómo pedir en 3 pasos</h2>
+            <div class="steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h3>Escríbenos</h3>
+                    <p>Por WhatsApp</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h3>Dinos qué necesitas</h3>
+                    <p>Producto o consulta</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h3>Confirma tu pedido</h3>
+                    <p>Recibe atención rápida</p>
+                </div>
+            </div>
+            <div style="text-align: center;">
+                <a href="https://wa.me/50582087396?text=Hola%20Farmacia%20V19%2C%20quiero%20hacer%20un%20pedido" 
+                   class="btn btn-whatsapp" 
+                   target="_blank"
+                   rel="noopener noreferrer">
+                   💬 Comenzar pedido ahora
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonios -->
+    <section>
+        <div class="container">
+            <h2>Lo que dicen nuestros clientes</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"Me respondieron por WhatsApp en menos de 5 minutos. Excelente servicio y buenos precios."</p>
+                    <p class="testimonial-author">— María G.</p>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"Siempre encuentro lo que necesito. La atención por WhatsApp es súper rápida."</p>
+                    <p class="testimonial-author">— Carlos R.</p>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"Recomendada totalmente. Pido desde casa y me llega rápido. ¡Los descuentos del 25% son geniales!"</p>
+                    <p class="testimonial-author">— Ana L.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Formulario simple (captación) -->
+    <section class="form-section">
+        <div class="container">
+            <h2>📱 Recibe promociones por WhatsApp</h2>
+            <p class="section-subtitle">Déjanos tu número y te enviaremos ofertas exclusivas</p>
+            
+            <form class="simple-form" action="#" method="post">
+                <input type="text" placeholder="Tu nombre" required>
+                <input type="tel" placeholder="WhatsApp (ej: 82087396)" required>
+                <button type="submit" class="btn btn-primary">📲 Quiero recibir promociones</button>
+                <p class="form-note">Solo enviaremos ofertas, no spam. Puedes cancelar cuando quieras.</p>
+            </form>
+        </div>
+    </section>
+
+    <!-- Preguntas Frecuentes -->
+    <section>
+        <div class="container">
+            <h2>Preguntas frecuentes</h2>
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <div class="faq-question">¿Realizan pedidos por WhatsApp?</div>
+                    <div class="faq-answer">Sí. Escríbenos al <strong>82087396</strong> y te respondemos en menos de 5 minutos.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">¿Qué productos ofrecen?</div>
+                    <div class="faq-answer">Medicamentos (Antigripal, Ibuprofeno), vitaminas, higiene y cuidado personal.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">¿Tienen promociones?</div>
+                    <div class="faq-answer">Sí. ¡Hasta 25% de descuento en medicamentos seleccionados!</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">¿Hacen entregas a domicilio?</div>
+                    <div class="faq-answer">Consulta disponibilidad según tu zona por WhatsApp al 82087396.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">¿Cuál es el horario de atención?</div>
+                    <div class="faq-answer">Lunes a sábado — 8:00 a.m. a 10:00 p.m.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ubicación y Contacto -->
+    <section id="contacto">
+        <div class="container">
+            <h2>📍 Estamos para ayudarte</h2>
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <div class="contact-icon">📍</div>
+                    <h3>Dirección</h3>
+                    <p>[Barrio San Nicolas,del monumento 4 Cuadras al N]</p>
+                    <a href="https://maps.google.com/?q=TU_DIRECCION_AQUI" class="map-link" style="color: #2E7D32; text-decoration: none; font-weight: 600;" target="_blank">
+                        🗺️ Ver en Google Maps →
+                    </a>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon">📞</div>
+                    <h3>WhatsApp</h3>
+                    <div class="contact-number">82087396</div>
+                    <a href="https://wa.me/50582087396" class="btn btn-primary" style="margin-top: 16px; display: inline-block;" target="_blank">
+                        💬 Escríbenos ahora
+                    </a>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon">🕒</div>
+                    <h3>Horario</h3>
+                    <p>Lunes a sábado</p>
+                    <p><strong>8:00 a.m. — 10:00 p.m.</strong></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Final -->
+    <section style="background: linear-gradient(135deg, #E8F5E9 0%, #FFFFFF 100%);">
+        <div class="container" style="text-align: center;">
+            <h2>¿Necesitas algo más?</h2>
+            <p style="font-size: 18px; margin-bottom: 32px; max-width: 600px; margin-left: auto; margin-right: auto;">Estamos para ayudarte. Escríbenos ahora y recibe atención rápida.</p>
+            <a href="https://wa.me/50582087396?text=Hola%20Farmacia%20V19%2C%20necesito%20ayuda" 
+               class="btn btn-whatsapp" 
+               target="_blank">
+               💬 Contáctanos ahora
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>© 2025 Farmacia V19 — Tu salud es nuestra prioridad</p>
+            <p style="margin-top: 16px; font-size: 14px;">💊 Atención rápida · Productos de calidad · Pedidos por WhatsApp: 82087396</p>
+        </div>
+    </footer>
+
+    <!-- FAQ Accordion simple (JavaScript opcional) -->
+    <script>
+        // FAQ toggle para móvil (mejora UX)
+        const faqQuestions = document.querySelectorAll('.faq-question');
+        faqQuestions.forEach(question => {
+            question.addEventListener('click', () => {
+                const answer = question.nextElementSibling;
+                if (answer.style.display === 'none') {
+                    answer.style.display = 'block';
+                } else {
+                    answer.style.display = 'none';
+                }
+            });
+            // Inicializar visibles
+            question.nextElementSibling.style.display = 'block';
+        });
+    </script>
+
+</body>
+</html>

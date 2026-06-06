@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estilo & Encanto Salón | Managua, Nicaragua</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome para Iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    },
+                    colors: {
+                        salon: {
+                            50: '#fdf2f8',
+                            100: '#fce7f3',
+                            200: '#fbcfe8',
+                            300: '#f9a8d4',
+                            400: '#f472b6',
+                            500: '#ec4899', // Color principal (Rosa elegante)
+                            600: '#db2777',
+                            700: '#be185d',
+                            800: '#9d174d',
+                            900: '#831843',
+                        },
+                        dark: '#1f2937',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Estilos personalizados adicionales */
+        .hero-pattern {
+            background-color: #1f2937;
+            background-image: linear-gradient(rgba(31, 41, 55, 0.7), rgba(31, 41, 55, 0.8)), url('https://images.unsplash.com/photo-1560066984-138dadb4c035?q=80&w=1920&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+        .service-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+        }
+        .whatsapp-float {
+            position: fixed;
+            width: 60px;
+            height: 60px;
+            bottom: 40px;
+            right: 40px;
+            background-color: #25d366;
+            color: #FFF;
+            border-radius: 50px;
+            text-align: center;
+            font-size: 30px;
+            box-shadow: 2px 2px 3px #999;
+            z-index: 100;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: transform 0.3s;
+        }
+        .whatsapp-float:hover {
+            transform: scale(1.1);
+        }
+    </style>
+</head>
+<body class="font-sans text-gray-800 bg-salon-50 antialiased selection:bg-salon-300 selection:text-white">
+
+    <!-- Navbar -->
+    <header class="fixed w-full top-0 z-50 bg-white/90 backdrop-blur-md shadow-sm transition-all duration-300" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <div class="flex-shrink-0 flex items-center">
+                    <a href="#" class="font-serif text-2xl font-bold text-salon-700 tracking-wide">
+                        Estilo & <span class="text-salon-500">Encanto</span>
+                    </a>
+                </div>
+                
+                <!-- Desktop Menu -->
+                <nav class="hidden md:flex space-x-8 items-center">
+                    <a href="#inicio" class="text-gray-600 hover:text-salon-600 font-medium transition-colors">Inicio</a>
+                    <a href="#servicios" class="text-gray-600 hover:text-salon-600 font-medium transition-colors">Servicios</a>
+                    <a href="#galeria" class="text-gray-600 hover:text-salon-600 font-medium transition-colors">Galería</a>
+                    <a href="#resenas" class="text-gray-600 hover:text-salon-600 font-medium transition-colors">Reseñas</a>
+                    <a href="#ubicacion" class="text-gray-600 hover:text-salon-600 font-medium transition-colors">Ubicación</a>
+                    <a href="https://wa.me/50588888888" target="_blank" class="bg-salon-600 hover:bg-salon-700 text-white px-5 py-2.5 rounded-full font-medium transition-colors shadow-md shadow-salon-200">
+                        <i class="fa-brands fa-whatsapp mr-2"></i>Agendar Cita
+                    </a>
+                </nav>
+
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-gray-600 hover:text-salon-600 focus:outline-none p-2">
+                        <i class="fa-solid fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu (Hidden by default) -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-100 absolute w-full shadow-lg">
+            <div class="px-4 pt-2 pb-6 space-y-2">
+                <a href="#inicio" class="block px-3 py-3 text-base font-medium text-gray-700 hover:text-salon-600 hover:bg-salon-50 rounded-md">Inicio</a>
+                <a href="#servicios" class="block px-3 py-3 text-base font-medium text-gray-700 hover:text-salon-600 hover:bg-salon-50 rounded-md">Servicios</a>
+                <a href="#galeria" class="block px-3 py-3 text-base font-medium text-gray-700 hover:text-salon-600 hover:bg-salon-50 rounded-md">Galería</a>
+                <a href="#resenas" class="block px-3 py-3 text-base font-medium text-gray-700 hover:text-salon-600 hover:bg-salon-50 rounded-md">Reseñas</a>
+                <a href="#ubicacion" class="block px-3 py-3 text-base font-medium text-gray-700 hover:text-salon-600 hover:bg-salon-50 rounded-md">Ubicación</a>
+                <a href="https://wa.me/50588888888" target="_blank" class="block w-full text-center mt-4 bg-salon-600 text-white px-5 py-3 rounded-md font-medium">
+                    <i class="fa-brands fa-whatsapp mr-2"></i>Agendar Cita
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero-pattern h-screen flex items-center pt-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center md:text-left flex flex-col md:flex-row items-center">
+            <div class="w-full md:w-1/2 md:pr-12 text-white">
+                <span class="uppercase tracking-[0.2em] text-salon-200 font-semibold text-sm mb-4 block">El secreto de tu belleza en Managua</span>
+                <h1 class="font-serif text-4xl sm:text-5xl md:text-6xl font-bold leading-tight mb-6">
+                    Resalta tu luz <br> <span class="text-salon-300 italic">natural</span>
+                </h1>
+                <p class="text-lg md:text-xl text-gray-200 mb-8 font-light max-w-lg mx-auto md:mx-0">
+                    Únete a las cientos de clientas satisfechas. Somos expertos en colorimetría, balayage y el mejor cuidado para tus manos y pies en un ambiente relajante.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
+                    <a href="https://wa.me/50588888888" target="_blank" class="bg-salon-500 hover:bg-salon-600 text-white px-8 py-4 rounded-full font-semibold text-lg transition-all shadow-lg transform hover:-translate-y-1">
+                        Reserva por WhatsApp
+                    </a>
+                    <a href="#servicios" class="bg-white/10 hover:bg-white/20 backdrop-blur-sm border border-white/30 text-white px-8 py-4 rounded-full font-semibold text-lg transition-all">
+                        Ver Servicios
+                    </a>
+                </div>
+                
+                <!-- Google Rating Badge -->
+                <div class="mt-10 flex items-center justify-center md:justify-start space-x-3 bg-black/30 w-fit px-5 py-3 rounded-2xl backdrop-blur-sm mx-auto md:mx-0 border border-white/10">
+                    <div class="flex text-yellow-400 text-lg">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star-half-stroke"></i>
+                    </div>
+                    <span class="text-white font-medium">4.8/5 en Google Maps</span>
+                </div>
+            </div>
+            <div class="hidden md:block w-full md:w-1/2">
+                <!-- Espacio vacío o para imagen abstracta si se desea, el background ya cubre esto -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="servicios" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="font-serif text-3xl md:text-4xl font-bold text-gray-900 mb-4">Nuestros Servicios Especializados</h2>
+                <div class="w-24 h-1 bg-salon-400 mx-auto rounded-full mb-6"></div>
+                <p class="text-gray-600 text-lg">Utilizamos productos de la más alta calidad internacional para garantizar resultados duraderos y cuidar la salud de tu cabello y piel.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Servicio 1 -->
+                <div class="service-card bg-salon-50 rounded-2xl overflow-hidden border border-salon-100 group">
+                    <div class="h-48 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1620331311520-246422fd82f9?q=80&w=800&auto=format&fit=crop" alt="Colorimetría y Balayage" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+                        <h3 class="absolute bottom-4 left-6 font-serif text-2xl font-bold text-white">Color y Balayage</h3>
+                    </div>
+                    <div class="p-6">
+                        <p class="text-gray-600 mb-4 line-clamp-3">Somos el salón más recomendado en Managua para rubios perfectos, balayage sin daño y corrección de color. Evaluamos tu cabello antes de cualquier proceso.</p>
+                        <a href="https://wa.me/50588888888?text=Hola,%20quisiera%20cotizar%20un%20servicio%20de%20color/balayage" target="_blank" class="text-salon-600 font-semibold flex items-center hover:text-salon-800 transition-colors">
+                            Cotizar servicio <i class="fa-solid fa-arrow-right ml-2 text-sm"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Servicio 2 -->
+                <div class="service-card bg-salon-50 rounded-2xl overflow-hidden border border-salon-100 group">
+                    <div class="h-48 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1522337660859-02fbefca4702?q=80&w=800&auto=format&fit=crop" alt="Uñas Acrílicas" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+                        <h3 class="absolute bottom-4 left-6 font-serif text-2xl font-bold text-white">Nail Bar & Spa</h3>
+                    </div>
+                    <div class="p-6">
+                        <p class="text-gray-600 mb-4 line-clamp-3">Nuestras clientas lo dicen: "el acrílico no se levanta". Manicura rusa, diseños en tendencia 3D, esmaltado semipermanente y pedicura spa relajante.</p>
+                        <a href="https://wa.me/50588888888?text=Hola,%20quisiera%20agendar%20cita%20para%20uñas" target="_blank" class="text-salon-600 font-semibold flex items-center hover:text-salon-800 transition-colors">
+                            Ver catálogo <i class="fa-solid fa-arrow-right ml-2 text-sm"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Servicio 3 -->
+                <div class="service-card bg-salon-50 rounded-2xl overflow-hidden border border-salon-100 group">
+                    <div class="h-48 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1582095133179-bfd08e2fc6b3?q=80&w=800&auto=format&fit=crop" alt="Tratamientos y Keratina" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+                        <h3 class="absolute bottom-4 left-6 font-serif text-2xl font-bold text-white">Keratina & Alisados</h3>
+                    </div>
+                    <div class="p-6">
+                        <p class="text-gray-600 mb-4 line-clamp-3">Olvídate del frizz provocado por el clima de Nicaragua. Ofrecemos nanoplastia, keratina orgánica y botox capilar para un liso perfecto y sedoso.</p>
+                        <a href="https://wa.me/50588888888?text=Hola,%20quisiera%20información%20sobre%20alisados" target="_blank" class="text-salon-600 font-semibold flex items-center hover:text-salon-800 transition-colors">
+                            Reservar evaluación <i class="fa-solid fa-arrow-right ml-2 text-sm"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="galeria" class="py-20 bg-salon-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <h2 class="font-serif text-3xl md:text-4xl font-bold text-gray-900 mb-4">Nuestro Trabajo</h2>
+                <div class="w-24 h-1 bg-salon-400 mx-auto rounded-full mb-6"></div>
+                <p class="text-gray-600 text-lg">Un vistazo al arte que creamos todos los días. Diseños de uñas, colorimetría perfecta y maquillajes que resaltan tu belleza.</p>
+            </div>
+
+            <!-- Image Grid -->
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 md:gap-6">
+                <!-- Foto 1 -->
+                <div class="relative overflow-hidden rounded-2xl aspect-square group shadow-sm">
+                    <img src="https://images.unsplash.com/photo-1595476108010-b4d1f10d5e43?q=80&w=600&auto=format&fit=crop" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" alt="Trabajo de Balayage">
+                    <div class="absolute inset-0 bg-salon-900/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center backdrop-blur-[2px]">
+                        <span class="text-white font-serif text-lg md:text-xl font-medium tracking-wide">Balayage</span>
+                    </div>
+                </div>
+                
+                <!-- Foto 2 -->
+                <div class="relative overflow-hidden rounded-2xl aspect-square group shadow-sm">
+                    <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?q=80&w=600&auto=format&fit=crop" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" alt="Diseño de Uñas">
+                    <div class="absolute inset-0 bg-salon-900/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center backdrop-blur-[2px]">
+                        <span class="text-white font-serif text-lg md:text-xl font-medium tracking-wide">Nail Art</span>
+                    </div>
+                </div>
+
+                <!-- Foto 3 -->
+                <div class="relative overflow-hidden rounded-2xl aspect-square group shadow-sm">
+                    <img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?q=80&w=600&auto=format&fit=crop" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" alt="Maquillaje Profesional">
+                    <div class="absolute inset-0 bg-salon-900/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center backdrop-blur-[2px]">
+                        <span class="text-white font-serif text-lg md:text-xl font-medium tracking-wide">Maquillaje</span>
+                    </div>
+                </div>
+
+                <!-- Foto 4 -->
+                <div class="relative overflow-hidden rounded-2xl aspect-square group shadow-sm">
+                    <img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?q=80&w=600&auto=format&fit=crop" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" alt="Corte y Estilismo">
+                    <div class="absolute inset-0 bg-salon-900/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center backdrop-blur-[2px]">
+                        <span class="text-white font-serif text-lg md:text-xl font-medium tracking-wide">Estilismo</span>
+                    </div>
+                </div>
+
+                <!-- Foto 5 -->
+                <div class="relative overflow-hidden rounded-2xl aspect-square group shadow-sm">
+                    <img src="https://images.unsplash.com/photo-1516975080661-46bce0aa2cc1?q=80&w=600&auto=format&fit=crop" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" alt="Pedicura Spa">
+                    <div class="absolute inset-0 bg-salon-900/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center backdrop-blur-[2px]">
+                        <span class="text-white font-serif text-lg md:text-xl font-medium tracking-wide">Pedicura Spa</span>
+                    </div>
+                </div>
+
+                <!-- Foto 6 -->
+                <div class="relative overflow-hidden rounded-2xl aspect-square group shadow-sm">
+                    <img src="https://images.unsplash.com/photo-1595085189037-1d21dc80b7ef?q=80&w=600&auto=format&fit=crop" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" alt="Peinados de Novia">
+                    <div class="absolute inset-0 bg-salon-900/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center backdrop-blur-[2px]">
+                        <span class="text-white font-serif text-lg md:text-xl font-medium tracking-wide">Peinados</span>
+                    </div>
+                </div>
+
+                <!-- Foto 7 -->
+                <div class="relative overflow-hidden rounded-2xl aspect-square group shadow-sm">
+                    <img src="https://images.unsplash.com/photo-1583001931096-959e9a1a6223?q=80&w=600&auto=format&fit=crop" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" alt="Extensiones de Pestañas">
+                    <div class="absolute inset-0 bg-salon-900/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center backdrop-blur-[2px]">
+                        <span class="text-white font-serif text-lg md:text-xl font-medium tracking-wide">Pestañas</span>
+                    </div>
+                </div>
+
+                <!-- Foto 8 -->
+                <div class="relative overflow-hidden rounded-2xl aspect-square group shadow-sm">
+                    <img src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?q=80&w=600&auto=format&fit=crop" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" alt="Instalaciones del Salón">
+                    <div class="absolute inset-0 bg-salon-900/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center backdrop-blur-[2px]">
+                        <span class="text-white font-serif text-lg md:text-xl font-medium tracking-wide">Nuestras Instalaciones</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-12">
+                <a href="#" class="inline-flex items-center text-salon-600 font-semibold text-lg hover:text-salon-800 transition-colors group">
+                    <div class="w-10 h-10 rounded-full bg-salon-100 flex items-center justify-center mr-3 group-hover:bg-salon-200 transition-colors">
+                        <i class="fa-brands fa-instagram text-xl"></i>
+                    </div>
+                    Ver catálogo completo en Instagram
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section (Based on Google Maps Data Profile) -->
+    <section id="resenas" class="py-20 bg-salon-900 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-12">
+                <div class="max-w-2xl">
+                    <div class="flex items-center space-x-2 mb-4">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Google_%22G%22_logo.svg/120px-Google_%22G%22_logo.svg.png" alt="Google Logo" class="w-6 h-6 bg-white rounded-full p-1">
+                        <span class="font-medium text-salon-200">Reseñas de Google Maps</span>
+                    </div>
+                    <h2 class="font-serif text-3xl md:text-4xl font-bold mb-4">Lo que dicen nuestras clientas</h2>
+                    <p class="text-gray-300">Nuestra reputación se basa en la calidad de nuestro trabajo. No teníamos página web, ¡pero nuestras clientas nos hicieron famosas con sus recomendaciones!</p>
+                </div>
+                <div class="mt-6 md:mt-0 text-left md:text-right">
+                    <div class="text-4xl font-bold mb-1">4.8 <span class="text-xl text-gray-400 font-normal">/ 5.0</span></div>
+                    <div class="text-yellow-400 text-sm">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <div class="text-sm text-gray-400 mt-1">Basado en +120 reseñas</div>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- Review 1 -->
+                <div class="bg-gray-800 p-8 rounded-2xl relative">
+                    <i class="fa-solid fa-quote-right absolute top-6 right-8 text-4xl text-gray-700"></i>
+                    <div class="flex text-yellow-400 text-sm mb-4">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-gray-300 mb-6 italic">"Me encantó mi balayage. Las muchachas son súper amables y el local siempre está impecable. Recomiendo sacar cita los sábados porque siempre está lleno y es por algo. ¡El mejor de Managua!"</p>
+                    <div class="flex items-center">
+                        <div class="w-10 h-10 rounded-full bg-salon-600 flex items-center justify-center text-white font-bold text-lg mr-3">M</div>
+                        <div>
+                            <h4 class="font-medium">María Fernanda C.</h4>
+                            <span class="text-xs text-gray-400">Hace 2 semanas</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 2 -->
+                <div class="bg-gray-800 p-8 rounded-2xl relative">
+                    <i class="fa-solid fa-quote-right absolute top-6 right-8 text-4xl text-gray-700"></i>
+                    <div class="flex text-yellow-400 text-sm mb-4">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-gray-300 mb-6 italic">"Definitivamente el mejor lugar para uñas acrílicas. El acrílico no se levanta, son súper higiénicos con los instrumentos y los diseños que pedí quedaron exactamente igual a la foto de Pinterest."</p>
+                    <div class="flex items-center">
+                        <div class="w-10 h-10 rounded-full bg-purple-600 flex items-center justify-center text-white font-bold text-lg mr-3">A</div>
+                        <div>
+                            <h4 class="font-medium">Ana Lidia R.</h4>
+                            <span class="text-xs text-gray-400">Hace 1 mes</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 3 -->
+                <div class="bg-gray-800 p-8 rounded-2xl relative">
+                    <i class="fa-solid fa-quote-right absolute top-6 right-8 text-4xl text-gray-700"></i>
+                    <div class="flex text-yellow-400 text-sm mb-4">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i>
+                    </div>
+                    <p class="text-gray-300 mb-6 italic">"Fui por una keratina y mi cabello quedó espectacular. Muy buenos precios en comparación con otros salones de la zona de Los Robles, y la atención te hace sentir como reina. 100% recomendado."</p>
+                    <div class="flex items-center">
+                        <div class="w-10 h-10 rounded-full bg-blue-600 flex items-center justify-center text-white font-bold text-lg mr-3">C</div>
+                        <div>
+                            <h4 class="font-medium">Claudia M.</h4>
+                            <span class="text-xs text-gray-400">Hace 3 meses</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location & Contact Section -->
+    <section id="ubicacion" class="py-20 bg-salon-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                
+                <!-- Info de Contacto y Direccion -->
+                <div>
+                    <h2 class="font-serif text-3xl md:text-4xl font-bold text-gray-900 mb-6">Encuéntranos en Managua</h2>
+                    <p class="text-gray-600 mb-8 text-lg">Visítanos en nuestras instalaciones modernas y climatizadas. Tenemos amplio parqueo privado y seguridad.</p>
+                    
+                    <div class="space-y-6">
+                        <div class="flex items-start">
+                            <div class="w-12 h-12 rounded-full bg-salon-100 flex items-center justify-center text-salon-600 flex-shrink-0 mt-1">
+                                <i class="fa-solid fa-location-dot text-xl"></i>
+                            </div>
+                            <div class="ml-4">
+                                <h4 class="text-lg font-bold text-gray-900">Dirección (Referencia Nic.)</h4>
+                                <p class="text-gray-600 mt-1">Colonial Los Robles, del Hotel Seminole 2 cuadras al sur, 1/2 cuadra arriba. Casa #45.<br>Managua, Nicaragua.</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start">
+                            <div class="w-12 h-12 rounded-full bg-salon-100 flex items-center justify-center text-salon-600 flex-shrink-0 mt-1">
+                                <i class="fa-solid fa-clock text-xl"></i>
+                            </div>
+                            <div class="ml-4">
+                                <h4 class="text-lg font-bold text-gray-900">Horarios de Atención</h4>
+                                <ul class="text-gray-600 mt-1 space-y-1">
+                                    <li><span class="font-medium">Lunes - Viernes:</span> 8:00 AM - 6:00 PM</li>
+                                    <li><span class="font-medium text-salon-700">Sábados:</span> 8:00 AM - 5:00 PM (Cita sugerida)</li>
+                                    <li><span class="font-medium">Domingos:</span> Cerrado</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start">
+                            <div class="w-12 h-12 rounded-full bg-salon-100 flex items-center justify-center text-salon-600 flex-shrink-0 mt-1">
+                                <i class="fa-solid fa-phone text-xl"></i>
+                            </div>
+                            <div class="ml-4">
+                                <h4 class="text-lg font-bold text-gray-900">Teléfono / WhatsApp</h4>
+                                <p class="text-gray-600 mt-1">+505 8888 8888</p>
+                                <a href="https://wa.me/50588888888" target="_blank" class="inline-block mt-2 text-salon-600 font-medium hover:text-salon-800 underline">Escríbenos ahora</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mapa embebido de Google -->
+                <div class="h-[400px] w-full rounded-2xl overflow-hidden shadow-lg border border-gray-200 bg-gray-200">
+                    <!-- Nota: Se usa un iframe genérico apuntando a Los Robles, Managua como ejemplo realístico -->
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15603.220677579624!2d-86.26252925!3d12.1253018!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8f7155e1af997f7b%3A0xc66512b32f91eb!2sColonial%20Los%20Robles%2C%20Managua%2C%20Nicaragua!5e0!3m2!1ses!2s!4v1716300000000!5m2!1ses!2s" 
+                        width="100%" 
+                        height="100%" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/50588888888" class="whatsapp-float" target="_blank" aria-label="Contactar por WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white pt-16 pb-8 border-t-4 border-salon-500">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8 text-center md:text-left">
+                
+                <div>
+                    <a href="#" class="font-serif text-2xl font-bold tracking-wide text-white mb-4 block">
+                        Estilo & <span class="text-salon-400">Encanto</span>
+                    </a>
+                    <p class="text-gray-400 text-sm mt-4 max-w-xs mx-auto md:mx-0">
+                        El salón preferido de Managua. Especialistas en hacerte sentir y lucir espectacular todos los días.
+                    </p>
+                </div>
+                
+                <div>
+                    <h4 class="font-bold text-lg mb-4 text-salon-300">Enlaces Rápidos</h4>
+                    <ul class="space-y-2 text-gray-400 text-sm">
+                        <li><a href="#inicio" class="hover:text-salon-300 transition-colors">Inicio</a></li>
+                        <li><a href="#servicios" class="hover:text-salon-300 transition-colors">Nuestros Servicios</a></li>
+                        <li><a href="#galeria" class="hover:text-salon-300 transition-colors">Galería de Fotos</a></li>
+                        <li><a href="#resenas" class="hover:text-salon-300 transition-colors">Testimonios</a></li>
+                        <li><a href="#ubicacion" class="hover:text-salon-300 transition-colors">Cómo Llegar</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-bold text-lg mb-4 text-salon-300">Síguenos</h4>
+                    <p class="text-gray-400 text-sm mb-4">Mira nuestros trabajos diarios en redes sociales.</p>
+                    <div class="flex justify-center md:justify-start space-x-4">
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-salon-600 transition-colors">
+                            <i class="fa-brands fa-instagram text-xl"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-salon-600 transition-colors">
+                            <i class="fa-brands fa-facebook-f text-xl"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-salon-600 transition-colors">
+                            <i class="fa-brands fa-tiktok text-xl"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center text-sm text-gray-500">
+                <p>&copy; 2026 Estilo & Encanto Salón de Belleza. Todos los derechos reservados.</p>
+                <p class="mt-2 md:mt-0">Managua, Nicaragua</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript for Interactions -->
+    <script>
+        // Mobile Menu Toggle
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu when a link is clicked
+        const mobileLinks = menu.querySelectorAll('a');
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                menu.classList.add('hidden');
+            });
+        });
+
+        // Navbar scroll effect (add shadow and slight shrink on scroll)
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 20) {
+                navbar.classList.add('shadow-md', 'py-1');
+                navbar.classList.remove('py-3');
+            } else {
+                navbar.classList.remove('shadow-md', 'py-1');
+                navbar.classList.add('py-3');
+            }
+        });
+    </script>
+</body>
+</html>

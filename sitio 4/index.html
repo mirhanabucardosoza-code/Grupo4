@@ -1,0 +1,1459 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Distribuidora Rogama - Precios de Distribuidor a toda Nicaragua</title>
+    <!-- Tailwind CSS para el diseño premium -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Inter Font para tipografía moderna -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome para iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        /* Personalización de barra de desplazamiento */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f5f9;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #cbd5e1;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #94a3b8;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 flex flex-col min-h-screen">
+
+    <!-- Barra de Anuncios Superior -->
+    <div class="bg-blue-900 text-white text-xs md:text-sm py-2 px-4 text-center font-semibold flex items-center justify-center gap-2 relative z-50">
+        <span class="inline-flex h-2 w-2 rounded-full bg-emerald-400 animate-pulse"></span>
+        <span>🚚 ¡Envíos gratis a nivel nacional por compras mayores a C$ 8,000! Evita el tráfico del Oriental.</span>
+    </div>
+
+    <!-- Navegación Principal -->
+    <nav class="bg-white border-b border-slate-100 sticky top-0 z-40 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 md:h-20">
+                <div class="flex items-center">
+                    <div class="flex-shrink-0 flex items-center gap-3">
+                        <div class="bg-amber-500 text-blue-900 p-2.5 rounded-xl shadow-md flex items-center justify-center">
+                            <i class="fa-solid fa-boxes-packing text-xl md:text-2xl"></i>
+                        </div>
+                        <div>
+                            <span class="text-xl md:text-2xl font-black tracking-tight text-blue-900">ROGAMA</span>
+                            <span class="block text-[9px] md:text-[10px] font-bold text-amber-600 tracking-widest uppercase">Distribuidora Mayorista</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Menú Desktop -->
+                <div class="hidden md:flex items-center space-x-6">
+                    <a href="#inicio" class="text-slate-600 hover:text-blue-900 font-medium text-sm transition">Inicio</a>
+                    <a href="#beneficios" class="text-slate-600 hover:text-blue-900 font-medium text-sm transition">Nosotros</a>
+                    <a href="#catalogo" class="text-slate-600 hover:text-blue-900 font-medium text-sm transition">Catálogo</a>
+                    <a href="#envios" class="text-slate-600 hover:text-blue-900 font-medium text-sm transition">Envíos</a>
+                    <a href="#opiniones" class="text-slate-600 hover:text-blue-900 font-medium text-sm transition">Reseñas</a>
+                    <a href="#ubicacion" class="text-slate-600 hover:text-blue-900 font-medium text-sm transition">Contacto</a>
+                </div>
+                <!-- Carrito Resumen en Navbar -->
+                <div class="flex items-center gap-3">
+                    <button onclick="toggleCartDrawer()" class="relative bg-blue-50 text-blue-900 p-2.5 rounded-xl hover:bg-blue-100 transition focus:outline-none flex items-center gap-2 border border-blue-100">
+                        <i class="fa-solid fa-receipt text-lg"></i>
+                        <span class="hidden sm:inline font-semibold text-sm">Tu Cotización</span>
+                        <span id="cart-count-badge" class="absolute -top-1.5 -right-1.5 bg-amber-500 text-blue-900 text-xs font-black h-5 w-5 rounded-full flex items-center justify-center border-2 border-white shadow">0</span>
+                    </button>
+                    <!-- Menú Móvil Botón -->
+                    <button onclick="toggleMobileMenu()" class="md:hidden text-slate-600 hover:text-blue-900 p-2 focus:outline-none">
+                        <i id="menu-icon" class="fa-solid fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Menú Móvil Desplegable -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-slate-100 py-3 px-4 space-y-2 shadow-lg">
+            <a href="#inicio" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-lg text-slate-700 hover:bg-slate-50 font-medium text-sm">Inicio</a>
+            <a href="#beneficios" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-lg text-slate-700 hover:bg-slate-50 font-medium text-sm">Nosotros</a>
+            <a href="#catalogo" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-lg text-slate-700 hover:bg-slate-50 font-medium text-sm">Catálogo Mayorista</a>
+            <a href="#envios" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-lg text-slate-700 hover:bg-slate-50 font-medium text-sm">Rutas de Envío</a>
+            <a href="#opiniones" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-lg text-slate-700 hover:bg-slate-50 font-medium text-sm">Reseñas de Clientes</a>
+            <a href="#ubicacion" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-lg text-slate-700 hover:bg-slate-50 font-medium text-sm">Ubicación y Contacto</a>
+        </div>
+    </nav>
+
+    <!-- Sección Hero -->
+    <section id="inicio" class="relative bg-gradient-to-br from-blue-900 via-indigo-950 to-slate-950 py-16 md:py-24 overflow-hidden text-white">
+        <!-- Decoraciones de fondo -->
+        <div class="absolute inset-0 opacity-10">
+            <div class="absolute -top-40 -left-40 w-96 h-96 rounded-full bg-blue-500 blur-3xl"></div>
+            <div class="absolute -bottom-40 -right-40 w-96 h-96 rounded-full bg-amber-500 blur-3xl"></div>
+        </div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+            <!-- Columna Texto -->
+            <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-semibold bg-amber-500/10 text-amber-400 border border-amber-500/30">
+                    <i class="fa-solid fa-shop"></i> Proveedor Oficial de Pulperías y Comercios
+                </span>
+                <h1 class="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-black leading-none tracking-tight">
+                    Surtí tu negocio con los mejores precios de <span class="text-transparent bg-clip-text bg-gradient-to-r from-amber-400 to-yellow-300">Nicaragua</span>
+                </h1>
+                <p class="text-slate-300 text-sm md:text-base lg:text-lg max-w-xl mx-auto lg:mx-0">
+                    Evitá el caos del Mercado Oriental. Seleccioná tus productos de abarrotes, limpieza y cuidado personal, armá tu cotización en segundos y te la despachamos directamente a cualquier rincón de Nicaragua.
+                </p>
+                <!-- Estadísticas Rápidas -->
+                <div class="grid grid-cols-3 gap-4 py-4 max-w-md mx-auto lg:mx-0 text-center">
+                    <div class="bg-white/5 backdrop-blur-sm p-3 rounded-xl border border-white/10">
+                        <span class="block text-xl md:text-2xl font-bold text-amber-400">1,500+</span>
+                        <span class="text-[10px] md:text-xs text-slate-300">Productos Activos</span>
+                    </div>
+                    <div class="bg-white/5 backdrop-blur-sm p-3 rounded-xl border border-white/10">
+                        <span class="block text-xl md:text-2xl font-bold text-amber-400">100%</span>
+                        <span class="text-[10px] md:text-xs text-slate-300">Garantía Mayorista</span>
+                    </div>
+                    <div class="bg-white/5 backdrop-blur-sm p-3 rounded-xl border border-white/10">
+                        <span class="block text-xl md:text-2xl font-bold text-amber-400">17 Depts</span>
+                        <span class="text-[10px] md:text-xs text-slate-300">Envío Nacional</span>
+                    </div>
+                </div>
+                <!-- Acciones -->
+                <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+                    <a href="#catalogo" class="bg-amber-500 hover:bg-amber-600 text-blue-950 font-bold px-8 py-3.5 rounded-xl shadow-lg shadow-amber-500/25 transition flex items-center justify-center gap-2 text-base">
+                        <i class="fa-solid fa-cart-shopping"></i> Cotizar Productos
+                    </a>
+                    <a href="#ubicacion" class="bg-white/10 hover:bg-white/15 text-white font-medium px-8 py-3.5 rounded-xl border border-white/20 transition flex items-center justify-center gap-2 text-base">
+                        <i class="fa-solid fa-map-location-dot"></i> Ver Dónde Estamos
+                    </a>
+                </div>
+            </div>
+
+            <!-- Columna Tarjeta de Presentación / Interactiva -->
+            <div class="lg:col-span-5">
+                <div class="bg-white/10 backdrop-blur-md border border-white/15 p-6 md:p-8 rounded-3xl shadow-2xl relative">
+                    <!-- Destello decorativo -->
+                    <div class="absolute -top-3 -right-3 bg-amber-500 text-blue-950 font-bold text-[10px] px-3 py-1 rounded-full uppercase tracking-wider shadow animate-bounce">
+                        ¡Precios del Oriental!
+                    </div>
+                    <h3 class="text-xl font-bold mb-4 flex items-center gap-2">
+                        <i class="fa-solid fa-store text-amber-400"></i> Distribuidora Rogama
+                    </h3>
+                    <p class="text-xs text-slate-300 mb-4">
+                        Fundada en el Mercado Oriental de Managua, somos distribuidores de productos líderes de consumo masivo con más de 15 años de experiencia.
+                    </p>
+                    
+                    <ul class="space-y-3.5 text-xs md:text-sm">
+                        <li class="flex gap-3 items-start text-slate-200">
+                            <i class="fa-solid fa-location-dot text-amber-400 mt-0.5 text-base flex-shrink-0"></i>
+                            <span>Mercado Oriental, de la Iglesia El Calvario 1 cuadra al Este, 1/2 cuadra al Norte, Managua, Nicaragua.</span>
+                        </li>
+                        <li class="flex gap-3 items-center text-slate-200">
+                            <i class="fa-brands fa-whatsapp text-emerald-400 text-lg flex-shrink-0"></i>
+                            <span>Atención Directa: <strong class="text-white">+505 8888-7777</strong></span>
+                        </li>
+                        <li class="flex gap-3 items-center text-slate-200">
+                            <i class="fa-solid fa-clock text-amber-400 text-base flex-shrink-0"></i>
+                            <span>Lunes a Sábado: 8:00 AM - 5:00 PM / Domingos: Cerrado</span>
+                        </li>
+                    </ul>
+
+                    <div class="mt-6 pt-5 border-t border-white/10 flex items-center justify-between">
+                        <div class="flex items-center gap-1">
+                            <span class="text-amber-400 font-bold text-lg">4.7</span>
+                            <div class="flex text-amber-400 text-xs">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star-half-stroke"></i>
+                            </div>
+                        </div>
+                        <span class="text-[11px] text-slate-300 font-medium">Basado en Google Maps Reviews</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Beneficios -->
+    <section id="beneficios" class="py-16 bg-white border-b border-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <h2 class="text-2xl md:text-3.5xl font-extrabold text-blue-900 tracking-tight">
+                    ¿Por qué los comerciantes de Nicaragua prefieren a Rogama?
+                </h2>
+                <p class="text-slate-500 text-sm md:text-base mt-2">
+                    Ofrecemos las ventajas competitivas que tu negocio necesita para prosperar y multiplicar sus ganancias.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Beneficio 1 -->
+                <div class="bg-slate-50 p-6 md:p-8 rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition duration-300">
+                    <div class="bg-blue-100 text-blue-900 w-12 h-12 rounded-xl flex items-center justify-center mb-5 shadow-sm">
+                        <i class="fa-solid fa-tags text-xl"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-900 mb-2">Precios Especiales de Distribución</h3>
+                    <p class="text-slate-600 text-sm">
+                        Accede a precios de importación directamente. Cuanto más compres, tu precio por unidad baja sustancialmente por docena o caja cerrada.
+                    </p>
+                </div>
+                <!-- Beneficio 2 -->
+                <div class="bg-slate-50 p-6 md:p-8 rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition duration-300">
+                    <div class="bg-amber-100 text-amber-900 w-12 h-12 rounded-xl flex items-center justify-center mb-5 shadow-sm">
+                        <i class="fa-solid fa-truck-ramp-box text-xl"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-900 mb-2">Despacho Cómodo y Sin Estrés</h3>
+                    <p class="text-slate-600 text-sm">
+                        Olvídate de buscar parqueo o de cargar bultos pesados bajo el sol del Mercado Oriental. Nosotros consolidamos tu carga y te la entregamos.
+                    </p>
+                </div>
+                <!-- Beneficio 3 -->
+                <div class="bg-slate-50 p-6 md:p-8 rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition duration-300">
+                    <div class="bg-emerald-100 text-emerald-900 w-12 h-12 rounded-xl flex items-center justify-center mb-5 shadow-sm">
+                        <i class="fa-solid fa-comments-dollar text-xl"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-900 mb-2">Cotización al Instante por WhatsApp</h3>
+                    <p class="text-slate-600 text-sm">
+                        Arma tu pedido en nuestro sitio, simula tu compra en Córdobas, y con un clic envías todo a nuestros agentes para coordinar pago y entrega.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Catálogo / Cotizador -->
+    <section id="catalogo" class="py-16 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-10">
+                <span class="text-xs font-black uppercase text-amber-600 tracking-wider">¡Ahorra Tiempo y Dinero!</span>
+                <h2 class="text-2.5xl md:text-4xl font-extrabold text-blue-900 mt-1">
+                    Cotizador de Precios Mayoristas
+                </h2>
+                <p class="text-slate-500 text-sm md:text-base mt-2">
+                    Selecciona los productos y cantidades que deseas para tu negocio. Observa cómo cambian los precios según volumen.
+                </p>
+            </div>
+
+            <!-- Contenedor Principal Catálogo + Cotización Sidebar -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+                
+                <!-- Columna Catálogo (Izquierda - 8 Cols) -->
+                <div class="lg:col-span-8 space-y-6">
+                    <!-- Controles de búsqueda y filtrado -->
+                    <div class="bg-white p-4 rounded-2xl shadow-sm border border-slate-100 flex flex-col md:flex-row gap-4 items-center justify-between">
+                        <!-- Barra de Búsqueda -->
+                        <div class="relative w-full md:w-72">
+                            <i class="fa-solid fa-magnifying-glass text-slate-400 absolute left-3 top-3.5"></i>
+                            <input type="text" id="product-search" oninput="filterProducts()" placeholder="Buscar producto (ej: Arroz, Jabón)..." class="w-full pl-9 pr-4 py-2.5 rounded-xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition">
+                        </div>
+                        <!-- Categorías Selector Desktop/Tablet -->
+                        <div class="flex flex-wrap gap-2 w-full md:w-auto justify-center md:justify-end" id="category-filters">
+                            <!-- Inyectado dinámicamente -->
+                        </div>
+                    </div>
+
+                    <!-- Cuadrícula de Productos -->
+                    <div id="products-grid" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+                        <!-- Inyectado dinámicamente -->
+                    </div>
+                </div>
+
+                <!-- Columna Resumen Pedido (Derecha - 4 Cols) -->
+                <div class="lg:col-span-4 sticky top-24">
+                    <div class="bg-white rounded-3xl border border-slate-100 shadow-lg overflow-hidden flex flex-col">
+                        
+                        <!-- Encabezado de Cotización -->
+                        <div class="bg-blue-900 text-white p-5">
+                            <div class="flex justify-between items-center">
+                                <h3 class="font-bold text-lg flex items-center gap-2">
+                                    <i class="fa-solid fa-file-invoice-dollar text-amber-400"></i> Mi Cotización
+                                </h3>
+                                <button onclick="clearCart()" class="text-xs text-slate-300 hover:text-white underline transition">
+                                    Vaciar todo
+                                </button>
+                            </div>
+                            <span class="block text-xs text-blue-200 mt-1">Los precios mostrados son válidos para hoy</span>
+                        </div>
+
+                        <!-- Detalles del Comprador -->
+                        <div class="p-5 border-b border-slate-100 bg-slate-50 space-y-3">
+                            <div>
+                                <label class="block text-xs font-bold text-slate-600 uppercase mb-1">Nombre del Comercio/Pulpería:</label>
+                                <input type="text" id="buyer-business" placeholder="Ej. Pulpería La Bendición" class="w-full px-3 py-2 text-xs rounded-lg border border-slate-200 focus:outline-none focus:ring-2 focus:ring-blue-500 bg-white">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-slate-600 uppercase mb-1">Tu Nombre:</label>
+                                <input type="text" id="buyer-name" placeholder="Ej. Roberto Martínez" class="w-full px-3 py-2 text-xs rounded-lg border border-slate-200 focus:outline-none focus:ring-2 focus:ring-blue-500 bg-white">
+                            </div>
+                        </div>
+
+                        <!-- Lista de Productos en Cotización -->
+                        <div id="cart-items-container" class="p-5 max-h-72 overflow-y-auto space-y-3 divide-y divide-slate-100">
+                            <!-- Inyectado dinámicamente (si el carro está vacío se muestra mensaje) -->
+                            <div class="text-center py-8 text-slate-400">
+                                <i class="fa-solid fa-basket-shopping text-4xl mb-2 text-slate-300"></i>
+                                <p class="text-sm">Tu cotización está vacía.</p>
+                                <p class="text-xs mt-1">Agrega productos del catálogo para comenzar.</p>
+                            </div>
+                        </div>
+
+                        <!-- Resumen Financiero -->
+                        <div class="bg-slate-50 p-5 border-t border-slate-100 space-y-3">
+                            <div class="flex justify-between text-xs text-slate-600">
+                                <span>Subtotal</span>
+                                <span id="summary-subtotal" class="font-semibold">C$ 0.00</span>
+                            </div>
+                            <!-- Descuento por Volumen Desplegable -->
+                            <div class="flex justify-between text-xs text-emerald-600 font-semibold" id="discount-row">
+                                <span id="discount-label">Descuento Mayorista (0%)</span>
+                                <span id="summary-discount">-C$ 0.00</span>
+                            </div>
+                            <!-- Barra indicadora de Progreso de Descuento -->
+                            <div class="space-y-1">
+                                <div class="flex justify-between text-[10px] text-slate-500">
+                                    <span id="discount-progress-text">Agrega más para descuento de docena</span>
+                                    <span id="discount-progress-percent" class="font-bold">0%</span>
+                                </div>
+                                <div class="w-full bg-slate-200 h-1.5 rounded-full overflow-hidden">
+                                    <div id="discount-progress-bar" class="bg-emerald-500 h-full transition-all duration-300" style="width: 0%"></div>
+                                </div>
+                            </div>
+                            <div class="border-t border-slate-200 pt-3 flex justify-between items-baseline">
+                                <span class="text-sm font-bold text-slate-800">Total Estimado</span>
+                                <div class="text-right">
+                                    <span id="summary-total-nio" class="text-2xl font-black text-blue-900 block">C$ 0.00</span>
+                                    <span id="summary-total-usd" class="text-xs text-slate-500 font-medium">aprox. $0.00 USD</span>
+                                </div>
+                            </div>
+
+                            <!-- Botón Enviar a WhatsApp -->
+                            <button onclick="sendWhatsAppQuote()" class="w-full bg-emerald-500 hover:bg-emerald-600 text-white font-bold py-3.5 px-4 rounded-xl shadow-md hover:shadow-lg transition flex items-center justify-center gap-2 mt-2">
+                                <i class="fa-brands fa-whatsapp text-lg"></i> Enviar a WhatsApp
+                            </button>
+                            <p class="text-[10px] text-center text-slate-400 mt-1.5">Se abrirá un chat directo con tu cotización organizada lista para procesar.</p>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Envíos a Departamentos -->
+    <section id="envios" class="py-16 bg-white border-b border-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <!-- Columna Izquierda: Información de cobertura -->
+                <div class="lg:col-span-5 space-y-5">
+                    <span class="text-xs font-black uppercase text-blue-600 tracking-wider">📦 Despacho a Todo el País</span>
+                    <h2 class="text-2.5xl md:text-4xl font-extrabold text-blue-900 tracking-tight">
+                        Envíos Directos de Managua a tu Departamento
+                    </h2>
+                    <p class="text-slate-600 text-sm md:text-base">
+                        Contamos con alianzas logísticas y camiones propios que viajan semanalmente a los principales centros urbanos de Nicaragua.
+                    </p>
+                    
+                    <div class="space-y-3.5">
+                        <div class="flex items-start gap-3">
+                            <div class="bg-blue-50 p-2 rounded-lg text-blue-900 mt-1">
+                                <i class="fa-solid fa-truck-fast"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-slate-900 text-sm">Rápido y Asegurado</h4>
+                                <p class="text-xs text-slate-500">Garantizamos que la mercadería llegue seca, completa y bien sellada en bultos flejados.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <div class="bg-blue-50 p-2 rounded-lg text-blue-900 mt-1">
+                                <i class="fa-solid fa-map"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-slate-900 text-sm">Frecuencia Semanal</h4>
+                                <p class="text-xs text-slate-500">Salidas programadas fijas para que nunca te quedes sin inventario en tu pulpería.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Columna Derecha: Simulador de envío interactivo -->
+                <div class="lg:col-span-7">
+                    <div class="bg-slate-50 border border-slate-200 p-6 md:p-8 rounded-3xl shadow-md">
+                        <h3 class="text-lg font-bold text-blue-900 mb-4 flex items-center gap-2">
+                            <i class="fa-solid fa-calculator text-amber-500"></i> Calculador de Tiempos y Fletes
+                        </h3>
+                        <p class="text-xs text-slate-500 mb-6">
+                            Selecciona tu departamento para verificar la tarifa de transporte estimada y los días programados de despacho.
+                        </p>
+
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+                            <div>
+                                <label class="block text-xs font-bold text-slate-600 uppercase mb-2">1. Selecciona Departamento:</label>
+                                <select id="shipping-dept-select" onchange="calculateShipping()" class="w-full bg-white border border-slate-200 px-4 py-3 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-blue-500">
+                                    <!-- Inyectado dinámicamente -->
+                                </select>
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-slate-600 uppercase mb-2">2. Volumen Estimado de Carga:</label>
+                                <select id="shipping-volume-select" onchange="calculateShipping()" class="w-full bg-white border border-slate-200 px-4 py-3 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-blue-500">
+                                    <option value="bajo">Carga Baja (Bolsas o Cajas sueltas)</option>
+                                    <option value="medio" selected>Carga Mediana (Varias cajas y sacos)</option>
+                                    <option value="alto">Carga Pesada (Pallets o pedido completo)</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <!-- Resultados de Simulación -->
+                        <div class="bg-white border border-slate-200 rounded-2xl p-5 grid grid-cols-1 md:grid-cols-3 gap-4 text-center">
+                            <div class="p-2 border-b md:border-b-0 md:border-r border-slate-100">
+                                <span class="text-xs text-slate-400 block font-medium uppercase mb-1">Días de Salida</span>
+                                <span id="ship-days" class="text-sm font-bold text-blue-900">Martes y Jueves</span>
+                            </div>
+                            <div class="p-2 border-b md:border-b-0 md:border-r border-slate-100">
+                                <span class="text-xs text-slate-400 block font-medium uppercase mb-1">Tiempo de Tránsito</span>
+                                <span id="ship-duration" class="text-sm font-bold text-blue-900">24 a 48 Horas</span>
+                            </div>
+                            <div class="p-2">
+                                <span class="text-xs text-slate-400 block font-medium uppercase mb-1">Costo de Envío</span>
+                                <span id="ship-cost" class="text-base font-black text-emerald-600">C$ 150.00</span>
+                                <span class="block text-[9px] text-slate-400" id="ship-free-alert">¡Gratis en compras grandes!</span>
+                            </div>
+                        </div>
+
+                        <div class="mt-4 flex gap-2 items-center text-xs text-slate-400">
+                            <i class="fa-solid fa-circle-info text-amber-500"></i>
+                            <span>Las tarifas son estimadas. El flete final se confirma al empacar y pesar la mercadería en bodega.</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Reseñas y Testimonios -->
+    <section id="opiniones" class="py-16 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-4">
+                <div>
+                    <span class="text-xs font-black uppercase text-amber-600 tracking-wider">💬 Clientes Satisfechos</span>
+                    <h2 class="text-2.5xl md:text-4xl font-extrabold text-blue-900 mt-1">
+                        ¿Qué dicen sobre Distribuidora Rogama?
+                    </h2>
+                    <p class="text-slate-500 text-sm mt-2">
+                        Reseñas auténticas recopiladas del perfil comercial de Google Maps de clientes locales.
+                    </p>
+                </div>
+                <!-- Filtros por Estrellas -->
+                <div class="flex items-center gap-2">
+                    <span class="text-xs font-semibold text-slate-600">Filtrar por:</span>
+                    <select id="review-star-filter" onchange="renderReviews()" class="bg-white border border-slate-200 px-3 py-1.5 rounded-lg text-xs font-medium focus:outline-none focus:ring-1 focus:ring-blue-500">
+                        <option value="all">Todas las calificaciones</option>
+                        <option value="5">⭐⭐⭐⭐⭐ (5 Estrellas)</option>
+                        <option value="4">⭐⭐⭐⭐ (4 Estrellas)</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+                
+                <!-- Columna Izquierda: Grid de Reseñas (8 cols) -->
+                <div class="lg:col-span-8 grid grid-cols-1 md:grid-cols-2 gap-6" id="reviews-grid">
+                    <!-- Inyectado dinámicamente -->
+                </div>
+
+                <!-- Columna Derecha: Agregar Nueva Reseña (4 cols) -->
+                <div class="lg:col-span-4 bg-white p-6 md:p-8 rounded-3xl border border-slate-100 shadow-md">
+                    <h3 class="text-base font-extrabold text-blue-900 mb-2 flex items-center gap-2">
+                        <i class="fa-solid fa-pen-nib text-amber-500"></i> ¿Eres cliente?
+                    </h3>
+                    <p class="text-xs text-slate-500 mb-5">
+                        Ayúdanos a mejorar nuestro servicio y comparte tu opinión con otros dueños de pulperías de Nicaragua.
+                    </p>
+
+                    <!-- Formulario de Reseña -->
+                    <div class="space-y-4 text-xs md:text-sm">
+                        <div>
+                            <label class="block text-xs font-bold text-slate-600 uppercase mb-1">Nombre Completo:</label>
+                            <input type="text" id="new-review-name" placeholder="Ej. Juana Pérez" class="w-full px-3 py-2 border border-slate-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 text-xs">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-slate-600 uppercase mb-1">Ciudad / Negocio:</label>
+                            <input type="text" id="new-review-location" placeholder="Ej. Masaya / Mini Súper Juana" class="w-full px-3 py-2 border border-slate-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 text-xs">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-slate-600 uppercase mb-1">Calificación:</label>
+                            <div class="flex gap-2 items-center text-lg text-amber-400" id="star-selector-container">
+                                <button onclick="setNewReviewRating(1)" class="star-btn hover:scale-110 transition"><i class="fa-regular fa-star" id="star-1"></i></button>
+                                <button onclick="setNewReviewRating(2)" class="star-btn hover:scale-110 transition"><i class="fa-regular fa-star" id="star-2"></i></button>
+                                <button onclick="setNewReviewRating(3)" class="star-btn hover:scale-110 transition"><i class="fa-regular fa-star" id="star-3"></i></button>
+                                <button onclick="setNewReviewRating(4)" class="star-btn hover:scale-110 transition"><i class="fa-regular fa-star" id="star-4"></i></button>
+                                <button onclick="setNewReviewRating(5)" class="star-btn hover:scale-110 transition"><i class="fa-regular fa-star" id="star-5"></i></button>
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-slate-600 uppercase mb-1">Tu Opinión o Experiencia:</label>
+                            <textarea id="new-review-comment" rows="3" placeholder="Comenta qué te parecieron los precios y la rapidez de respuesta..." class="w-full px-3 py-2 border border-slate-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 text-xs"></textarea>
+                        </div>
+                        <button onclick="submitReview()" class="w-full bg-blue-900 hover:bg-blue-950 text-white font-bold py-2.5 rounded-lg text-xs shadow transition flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-paper-plane"></i> Publicar Comentario
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Ubicación y Traductor "A lo Nica" -->
+    <section id="ubicacion" class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- Columna Izquierda: Información de contacto y dirección -->
+                <div class="lg:col-span-5 space-y-6">
+                    <span class="text-xs font-black uppercase text-blue-600 tracking-wider">📍 ¿Cómo llegar?</span>
+                    <h2 class="text-2.5xl md:text-3.5xl font-extrabold text-blue-900 tracking-tight leading-tight">
+                        Encuéntranos en el Mercado Oriental
+                    </h2>
+                    
+                    <!-- Tarjeta Explicativa de Dirección Tradicional Nica -->
+                    <div class="bg-amber-50 border border-amber-200 p-5 rounded-2xl relative overflow-hidden">
+                        <div class="absolute -right-6 -bottom-6 text-amber-200 opacity-20 rotate-12">
+                            <i class="fa-solid fa-map-location text-8xl"></i>
+                        </div>
+                        <span class="inline-flex items-center gap-1 bg-amber-200 text-amber-800 text-[10px] font-black px-2.5 py-1 rounded-full uppercase mb-2">
+                            🇳🇮 Dirección Clásica Nicaragüense
+                        </span>
+                        <p class="text-sm font-bold text-amber-950">
+                            "De la Iglesia El Calvario, 1 cuadra al Este, media cuadra al Norte."
+                        </p>
+                        <p class="text-xs text-amber-800 mt-2">
+                            En Nicaragua no usamos nombres de calles o números de casas. Nuestra dirección se basa en puntos de referencia históricos muy conocidos.
+                        </p>
+                    </div>
+
+                    <!-- Dirección Virtual Traducida a GPS interactivo -->
+                    <div class="space-y-4 text-sm">
+                        <div class="flex gap-3 items-start">
+                            <div class="bg-blue-50 text-blue-900 p-2.5 rounded-xl mt-1 flex-shrink-0">
+                                <i class="fa-solid fa-compass"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-slate-900">Coordenadas de Referencia</h4>
+                                <p class="text-xs text-slate-500">Ideal si vienes manejando o mandas un taxista a retirar tu pedido.</p>
+                                <span class="inline-block bg-slate-100 text-slate-700 px-2 py-1 text-xs font-mono rounded mt-1.5">12.1524° N, 86.2625° W</span>
+                            </div>
+                        </div>
+                        <div class="flex gap-3 items-start">
+                            <div class="bg-blue-50 text-blue-900 p-2.5 rounded-xl mt-1 flex-shrink-0">
+                                <i class="fa-solid fa-phone"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-slate-900">Teléfonos Fijos y Pedidos</h4>
+                                <p class="text-xs text-slate-500">Llámanos antes de salir para tener tu carga lista en el andén.</p>
+                                <p class="text-xs font-bold text-slate-800 mt-1">+(505) 2244-1234 / +(505) 8888-7777</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-wrap gap-3">
+                        <button onclick="copyToClipboard('Mercado Oriental, de la Iglesia El Calvario 1 cuadra al Este, 1/2 cuadra al Norte, Managua, Nicaragua')" class="bg-slate-100 hover:bg-slate-200 text-slate-800 font-bold px-4 py-2.5 rounded-xl text-xs transition flex items-center gap-2">
+                            <i class="fa-solid fa-copy"></i> Copiar Dirección
+                        </button>
+                        <a href="https://www.google.com/maps" target="_blank" class="bg-blue-900 hover:bg-blue-950 text-white font-bold px-4 py-2.5 rounded-xl text-xs transition flex items-center gap-2">
+                            <i class="fa-solid fa-up-right-from-square"></i> Abrir en Google Maps
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Columna Derecha: Mapa de ubicación simulado interactivo -->
+                <div class="lg:col-span-7">
+                    <div class="bg-slate-100 border border-slate-200 rounded-3xl overflow-hidden shadow-md relative h-96">
+                        
+                        <!-- Simulación de Mapa Dinámico de Alta Calidad -->
+                        <div class="absolute inset-0 bg-slate-200 flex flex-col items-center justify-center p-4 text-center">
+                            
+                            <!-- Fondo del mapa con líneas y puntos simulando un mapa de Google Maps -->
+                            <div class="absolute inset-0 opacity-20 pointer-events-none" style="background-image: radial-gradient(#1e3a8a 1px, transparent 1px); background-size: 16px 16px;"></div>
+                            
+                            <!-- Icono de marcador -->
+                            <div class="relative z-10 mb-4 animate-bounce">
+                                <i class="fa-solid fa-location-dot text-6xl text-red-600 drop-shadow-lg"></i>
+                                <span class="absolute -top-1 left-1/2 -translate-x-1/2 bg-blue-900 text-white text-[9px] font-bold px-2 py-0.5 rounded-full shadow-md whitespace-nowrap">ROCOMA</span>
+                            </div>
+
+                            <div class="relative z-10 max-w-sm">
+                                <h4 class="font-extrabold text-blue-900 text-lg mb-1">Distribuidora Rogama</h4>
+                                <p class="text-xs text-slate-600 mb-4">Zona central del Mercado Oriental, cerca de las tiendas de abarrotes principales de El Calvario.</p>
+                                
+                                <div class="bg-white p-3.5 rounded-xl border border-slate-200 shadow-sm text-left text-xs space-y-1">
+                                    <p class="font-semibold text-slate-800"><i class="fa-solid fa-map-pin text-amber-500"></i> Referencia de Seguridad:</p>
+                                    <p class="text-slate-500">Nuestra bodega principal cuenta con seguridad privada y andén de carga para facilitar un cargue seguro de camiones y camionetas de los departamentos.</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Pie de Página -->
+    <footer class="bg-slate-950 text-white pt-16 pb-8 border-t border-slate-800 mt-auto">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-4 gap-10">
+            <!-- Info Distribuidora -->
+            <div class="space-y-4">
+                <div class="flex items-center gap-3">
+                    <div class="bg-amber-500 text-blue-950 p-2 rounded-lg flex items-center justify-center">
+                        <i class="fa-solid fa-boxes-packing text-lg"></i>
+                    </div>
+                    <div>
+                        <span class="text-lg font-bold tracking-tight text-white block">ROGAMA</span>
+                        <span class="block text-[8px] font-black text-amber-400 tracking-wider uppercase">Distribuidora Mayorista</span>
+                    </div>
+                </div>
+                <p class="text-xs text-slate-400">
+                    Tu socio de confianza en el Mercado Oriental de Managua. Compra directa, transparente y con envíos rápidos a nivel nacional.
+                </p>
+                <div class="flex space-x-3">
+                    <a href="#" class="bg-white/10 hover:bg-white/20 h-8 w-8 rounded-full flex items-center justify-center text-xs transition"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" class="bg-white/10 hover:bg-white/20 h-8 w-8 rounded-full flex items-center justify-center text-xs transition"><i class="fa-brands fa-whatsapp"></i></a>
+                    <a href="#" class="bg-white/10 hover:bg-white/20 h-8 w-8 rounded-full flex items-center justify-center text-xs transition"><i class="fa-solid fa-envelope"></i></a>
+                </div>
+            </div>
+
+            <!-- Categorías populares -->
+            <div>
+                <h4 class="text-sm font-bold text-white mb-4 uppercase tracking-wider">Líneas de Distribución</h4>
+                <ul class="space-y-2 text-xs text-slate-400">
+                    <li><a href="#catalogo" class="hover:text-amber-400 transition">Abarrotes y Granos Básicos</a></li>
+                    <li><a href="#catalogo" class="hover:text-amber-400 transition">Cuidado del Hogar y Limpieza</a></li>
+                    <li><a href="#catalogo" class="hover:text-amber-400 transition">Higiene y Cuidado Personal</a></li>
+                    <li><a href="#catalogo" class="hover:text-amber-400 transition">Bebidas y Lácteos</a></li>
+                    <li><a href="#catalogo" class="hover:text-amber-400 transition">Confitería y Snacks</a></li>
+                </ul>
+            </div>
+
+            <!-- Ubicaciones Clave de Envío -->
+            <div>
+                <h4 class="text-sm font-bold text-white mb-4 uppercase tracking-wider">Rutas Frecuentes</h4>
+                <ul class="space-y-2 text-xs text-slate-400">
+                    <li><span class="hover:text-amber-400 transition">León & Chinandega (Occidente)</span></li>
+                    <li><span class="hover:text-amber-400 transition">Masaya, Granada & Rivas (Sur)</span></li>
+                    <li><span class="hover:text-amber-400 transition">Estelí, Somoto & Ocotal (Norte)</span></li>
+                    <li><span class="hover:text-amber-400 transition">Matagalpa & Jinotega (Centro)</span></li>
+                    <li><span class="hover:text-amber-400 transition">Chontales & El Rama (Vía al Caribe)</span></li>
+                </ul>
+            </div>
+
+            <!-- Suscripción / Boletín de Precios -->
+            <div class="space-y-4">
+                <h4 class="text-sm font-bold text-white mb-4 uppercase tracking-wider">Boletín de Ofertas</h4>
+                <p class="text-xs text-slate-400">Recibe cada lunes el catálogo en PDF actualizado con rebajas especiales por WhatsApp.</p>
+                <div class="flex gap-2">
+                    <input type="text" placeholder="Celular (ej. 8888-1111)" class="bg-white/10 border border-white/20 text-white px-3 py-2 rounded-lg text-xs w-full focus:outline-none focus:ring-1 focus:ring-amber-500">
+                    <button onclick="subscribeAlert()" class="bg-amber-500 hover:bg-amber-600 text-blue-950 font-bold px-3 py-2 rounded-lg text-xs transition">
+                        Unirme
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-12 pt-8 border-t border-slate-800 flex flex-col md:flex-row justify-between text-xs text-slate-500 gap-4">
+            <p>© 2026 Distribuidora Rogama Nicaragua. Todos los derechos reservados.</p>
+            <div class="flex space-x-4">
+                <a href="#" class="hover:underline">Políticas de Venta</a>
+                <a href="#" class="hover:underline">Términos de Envío</a>
+                <a href="#" class="hover:underline">Soporte Técnico</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Script de lógica de aplicación -->
+    <script>
+        // --- 1. BASE DE DATOS DE PRODUCTOS ---
+        // Basado en marcas de consumo masivo muy tradicionales en Nicaragua
+        const PRODUCTS_DB = [
+            {
+                id: "p1",
+                name: "Arroz Faisán 96/4",
+                brand: "Faisán",
+                category: "abarrotes",
+                unit: "Libra (Llb)",
+                box_qty: 100,
+                unit_price: 18.50,
+                box_price: 1650.00, // C$16.50 por lb comprando saco
+                image: "🍚"
+            },
+            {
+                id: "p2",
+                name: "Aceite El Cocinero 1L",
+                brand: "El Cocinero",
+                category: "abarrotes",
+                unit: "Botella (1L)",
+                box_qty: 12,
+                unit_price: 65.00,
+                box_price: 684.00, // C$57.00 comprando caja
+                image: "🍾"
+            },
+            {
+                id: "p3",
+                name: "Frijol Rojo Nacional Seleccionado",
+                brand: "Local",
+                category: "abarrotes",
+                unit: "Libra (Lb)",
+                box_qty: 100,
+                unit_price: 24.00,
+                box_price: 2150.00, // C$21.50 por lb comprando quintal
+                image: "🧆"
+            },
+            {
+                id: "p4",
+                name: "Café Presto Instantáneo 150g",
+                brand: "Nestlé",
+                category: "bebidas",
+                unit: "Frasco",
+                box_qty: 12,
+                unit_price: 120.00,
+                box_price: 1260.00, // C$105.00 por unidad en caja
+                image: "☕"
+            },
+            {
+                id: "p5",
+                name: "Salsa de Tomate Natura's 106g",
+                brand: "Natura's",
+                category: "abarrotes",
+                unit: "Doypack",
+                box_qty: 24,
+                unit_price: 12.00,
+                box_price: 240.00, // C$10.00 por unidad en caja
+                image: "🥫"
+            },
+            {
+                id: "p6",
+                name: "Detergente Xedex Flores 1kg",
+                brand: "Xedex",
+                category: "limpieza",
+                unit: "Bolsa",
+                box_qty: 10,
+                unit_price: 95.00,
+                box_price: 830.00, // C$83.00 por unidad en caja
+                image: "🧼"
+            },
+            {
+                id: "p7",
+                name: "Jabón de Lavar Amazonas Azul",
+                brand: "Amazonas",
+                category: "limpieza",
+                unit: "Unidad",
+                box_qty: 24,
+                unit_price: 18.00,
+                box_price: 360.00, // C$15.00 en caja
+                image: "🧼"
+            },
+            {
+                id: "p8",
+                name: "Cloro El Rey Galón",
+                brand: "El Rey",
+                category: "limpieza",
+                unit: "Galón",
+                box_qty: 4,
+                unit_price: 75.00,
+                box_price: 260.00, // C$65.00 por galón
+                image: "🧪"
+            },
+            {
+                id: "p9",
+                name: "Azúcar Sulka Refinada",
+                brand: "Sulka",
+                category: "abarrotes",
+                unit: "Libra (Lb)",
+                box_qty: 100,
+                unit_price: 14.50,
+                box_price: 1300.00, // C$13.00 por lb en saco
+                image: "🍬"
+            },
+            {
+                id: "p10",
+                name: "Galletas Chiky Chocolate 6pk",
+                brand: "Pozuelo",
+                category: "dulces",
+                unit: "Paquete",
+                box_qty: 18,
+                unit_price: 45.00,
+                box_price: 684.00, // C$38.00 por paquete
+                image: "🍪"
+            },
+            {
+                id: "p11",
+                name: "Papel Higiénico Único Rendidore",
+                brand: "Único",
+                category: "higiene",
+                unit: "Paquete 4 Rollos",
+                box_qty: 12,
+                unit_price: 35.00,
+                box_price: 360.00, // C$30.00 por unidad
+                image: "🧻"
+            },
+            {
+                id: "p12",
+                name: "Atún Suli en Aceite 140g",
+                brand: "Suli",
+                category: "abarrotes",
+                unit: "Lata",
+                box_qty: 48,
+                unit_price: 28.00,
+                box_price: 1152.00, // C$24.00 por lata en caja
+                image: "🐟"
+            }
+        ];
+
+        // --- 2. CONFIGURACIÓN DE DEPARTAMENTOS (ENVÍOS) ---
+        const DEPARTMENTS = [
+            { id: "ni-mga", name: "Managua", days: "Lunes a Sábado", duration: "12 a 24 Horas", baseCost: 100, freeThreshold: 5000 },
+            { id: "ni-mas", name: "Masaya", days: "Martes y Jueves", duration: "24 Horas", baseCost: 150, freeThreshold: 8000 },
+            { id: "ni-gra", name: "Granada", days: "Martes y Jueves", duration: "24 Horas", baseCost: 180, freeThreshold: 8000 },
+            { id: "ni-car", name: "Carazo", days: "Miércoles", duration: "24 a 48 Horas", baseCost: 200, freeThreshold: 8000 },
+            { id: "ni-leo", name: "León", days: "Lunes, Miércoles y Viernes", duration: "24 Horas", baseCost: 220, freeThreshold: 8000 },
+            { id: "ni-chi", name: "Chinandega", days: "Lunes, Miércoles y Viernes", duration: "24 a 48 Horas", baseCost: 250, freeThreshold: 8000 },
+            { id: "ni-est", name: "Estelí", days: "Martes y Sábado", duration: "24 a 48 Horas", baseCost: 280, freeThreshold: 10000 },
+            { id: "ni-mat", name: "Matagalpa", days: "Miércoles y Sábado", duration: "24 a 48 Horas", baseCost: 280, freeThreshold: 10000 },
+            { id: "ni-jin", name: "Jinotega", days: "Miércoles y Sábado", duration: "48 Horas", baseCost: 320, freeThreshold: 12000 },
+            { id: "ni-cho", name: "Chontales (Juigalpa)", days: "Jueves", duration: "48 Horas", baseCost: 350, freeThreshold: 12000 },
+            { id: "ni-boa", name: "Boaco", days: "Jueves", duration: "48 Horas", baseCost: 300, freeThreshold: 10000 },
+            { id: "ni-riv", name: "Rivas", days: "Viernes", duration: "24 a 48 Horas", baseCost: 250, freeThreshold: 10000 },
+            { id: "ni-mad", name: "Madriz (Somoto)", days: "Sábado", duration: "48 Horas", baseCost: 380, freeThreshold: 12000 },
+            { id: "ni-nseg", name: "Nueva Segovia (Ocotal)", days: "Sábado", duration: "48 Horas", baseCost: 400, freeThreshold: 12000 },
+            { id: "ni-rio", name: "Río San Juan", days: "Lunes (Quincenal)", duration: "48 a 72 Horas", baseCost: 450, freeThreshold: 15000 },
+            { id: "ni-rasn", name: "Región Autónoma Caribe Norte", days: "Sábados programados", duration: "3 a 4 Días", baseCost: 600, freeThreshold: 20000 },
+            { id: "ni-rass", name: "Región Autónoma Caribe Sur", days: "Sábados programados", duration: "3 a 4 Días", baseCost: 600, freeThreshold: 20000 }
+        ];
+
+        // --- 3. COMENTARIOS DE CLIENTES EN GOOGLE MAPS ---
+        let REVIEWS_DB = [
+            {
+                id: 1,
+                name: "Marcos Centeno",
+                location: "Tipitapa / Pulpería El Primo",
+                stars: 5,
+                date: "Hace 2 semanas",
+                text: "Los mejores precios en granos básicos de todo el Oriental. Compré 3 sacos de arroz Faisán y me ahorré casi 400 Córdobas en comparación con los distribuidores de aquí de Tipitapa. Excelente que ya tengan web para pedir sin meterse al alboroto del mercado."
+            },
+            {
+                id: 2,
+                name: "Doña Mercedes Blandón",
+                location: "Masaya / Mini Súper Mercedes",
+                stars: 5,
+                date: "Hace 1 mes",
+                text: "Siempre compro el Xedex y el Cloro por cajas aquí para revender. La atención de los muchachos en la bodega es buenísima. Al inicio me daba miedo ir por el parqueo, pero con su ruta de despacho directo a Masaya me lo mandan los miércoles sin fallar."
+            },
+            {
+                id: 3,
+                name: "Julio Rostrán",
+                location: "Managua / Distribuidora JR",
+                stars: 4,
+                date: "Hace 3 días",
+                text: "Muy completo el surtido. Tienen de todo en abarrotes y dulces Diana. Lo único es que a veces el teléfono pasa ocupado porque pasa lleno el local, pero la atención es seria y el producto viene completo."
+            },
+            {
+                id: 4,
+                name: "Xavier Gutiérrez",
+                location: "Granada / Comercio Independiente",
+                stars: 5,
+                date: "Hace 1 mes",
+                text: "Súper recomendado. Honestidad en las pesas de los frijoles y el azúcar. No te andan quitando libras como en otros tramos del Oriental. Es una distribuidora familiar de mucha confianza."
+            }
+        ];
+
+        // --- STREAMING_CHUNK:Inicializando variables de estado global y controladores de eventos... ---
+        // --- 4. VARIABLES DE ESTADO ---
+        let cart = []; // Estructura: { product: Object, mode: 'unit'|'box', quantity: Number }
+        let selectedCategory = "all";
+        let newReviewRating = 0;
+        const FX_RATE_USD = 36.80; // Tasa de cambio estimada Córdobas a Dólares en Nicaragua
+
+        // --- 5. INICIALIZADOR DE INTERFAZ ---
+        window.onload = function() {
+            renderCategoryFilters();
+            renderCatalog();
+            renderShippingDropdown();
+            calculateShipping();
+            renderReviews();
+            updateCartUI();
+        };
+
+        // --- 6. GESTIÓN DE MENÚ MÓVIL Y DRAWERS ---
+        function toggleMobileMenu() {
+            const menu = document.getElementById("mobile-menu");
+            const icon = document.getElementById("menu-icon");
+            menu.classList.toggle("hidden");
+            if (menu.classList.contains("hidden")) {
+                icon.className = "fa-solid fa-bars text-xl";
+            } else {
+                icon.className = "fa-solid fa-xmark text-xl";
+            }
+        }
+
+        // --- 7. RENDERIZACIÓN DE CATEGORÍAS ---
+        function renderCategoryFilters() {
+            const categories = [
+                { id: "all", name: "Todos", icon: "fa-border-all" },
+                { id: "abarrotes", name: "Abarrotes", icon: "fa-bowl-rice" },
+                { id: "limpieza", name: "Limpieza", icon: "fa-pump-soap" },
+                { id: "higiene", name: "Higiene", icon: "fa-sparkles" },
+                { id: "bebidas", name: "Bebidas", icon: "fa-mug-hot" },
+                { id: "dulces", name: "Snacks", icon: "fa-cookie-bite" }
+            ];
+            const container = document.getElementById("category-filters");
+            container.innerHTML = categories.map(cat => `
+                <button onclick="setCategory('${cat.id}')" class="category-btn px-3 py-1.5 md:px-4 md:py-2 text-xs font-bold rounded-xl flex items-center gap-1.5 transition ${selectedCategory === cat.id ? 'bg-blue-900 text-white shadow-sm' : 'bg-slate-100 text-slate-600 hover:bg-slate-200'}">
+                    <i class="fa-solid ${cat.icon}"></i> ${cat.name}
+                </button>
+            `).join('');
+        }
+
+        function setCategory(catId) {
+            selectedCategory = catId;
+            renderCategoryFilters();
+            renderCatalog();
+        }
+
+        // --- 8. RENDERIZACIÓN DEL CATÁLOGO DE PRODUCTOS ---
+        function renderCatalog() {
+            const grid = document.getElementById("products-grid");
+            const searchVal = document.getElementById("product-search").value.toLowerCase();
+            
+            // Filtrado de productos
+            const filtered = PRODUCTS_DB.filter(p => {
+                const matchesCat = (selectedCategory === "all" || p.category === selectedCategory);
+                const matchesSearch = p.name.toLowerCase().includes(searchVal) || p.brand.toLowerCase().includes(searchVal);
+                return matchesCat && matchesSearch;
+            });
+
+            if (filtered.length === 0) {
+                grid.innerHTML = `
+                    <div class="col-span-full text-center py-12 bg-white rounded-2xl border border-slate-100">
+                        <i class="fa-solid fa-face-frown text-slate-300 text-5xl mb-3"></i>
+                        <h4 class="font-bold text-slate-700">No encontramos productos</h4>
+                        <p class="text-xs text-slate-400 mt-1">Prueba con otra palabra o categoría.</p>
+                    </div>
+                `;
+                return;
+            }
+
+            grid.innerHTML = filtered.map(p => {
+                return `
+                    <div class="bg-white rounded-2xl border border-slate-100 p-5 shadow-sm hover:shadow-md transition duration-300 flex flex-col justify-between">
+                        <div>
+                            <!-- Header de tarjeta -->
+                            <div class="flex justify-between items-start mb-3">
+                                <span class="bg-slate-100 text-slate-600 text-[10px] font-bold uppercase tracking-wider px-2 py-1 rounded">
+                                    ${p.brand}
+                                </span>
+                                <span class="text-2xl">${p.image}</span>
+                            </div>
+                            
+                            <!-- Nombre e Info -->
+                            <h3 class="font-bold text-slate-900 text-sm md:text-base leading-tight min-h-[40px]">
+                                ${p.name}
+                            </h3>
+                            <p class="text-[11px] text-slate-400 mt-1">
+                                Presentación: ${p.unit}
+                            </p>
+
+                            <!-- Precios Comparativos -->
+                            <div class="mt-4 p-3 bg-slate-50 rounded-xl space-y-2 border border-slate-100 text-xs">
+                                <div class="flex justify-between items-center">
+                                    <span class="text-slate-500">Por Unidad:</span>
+                                    <span class="font-extrabold text-blue-900">C$ ${p.unit_price.toFixed(2)}</span>
+                                </div>
+                                <div class="flex justify-between items-center pt-1.5 border-t border-slate-200">
+                                    <div class="text-left">
+                                        <span class="text-slate-500 block">Por Mayor (${p.box_qty} un.):</span>
+                                        <span class="text-[9px] text-emerald-600 font-bold">Ahorro por volumen</span>
+                                    </div>
+                                    <div class="text-right">
+                                        <span class="font-extrabold text-emerald-600">C$ ${p.box_price.toFixed(2)}</span>
+                                        <span class="block text-[9px] text-slate-400">(C$ ${(p.box_price/p.box_qty).toFixed(2)} / un)</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Acciones del Cotizador -->
+                        <div class="mt-5 space-y-3">
+                            <!-- Selector de modo (unidad o caja) -->
+                            <div class="flex bg-slate-100 p-1 rounded-lg">
+                                <button id="mode-unit-${p.id}" onclick="setProductCardMode('${p.id}', 'unit')" class="w-1/2 text-[10px] font-bold py-1 rounded-md bg-white text-slate-800 shadow-sm transition">
+                                    Unidad
+                                </button>
+                                <button id="mode-box-${p.id}" onclick="setProductCardMode('${p.id}', 'box')" class="w-1/2 text-[10px] font-bold py-1 rounded-md text-slate-500 hover:text-slate-800 transition">
+                                    Caja/Saco
+                                </button>
+                            </div>
+
+                            <div class="flex gap-2">
+                                <div class="flex items-center border border-slate-200 rounded-xl bg-white w-24 overflow-hidden">
+                                    <button onclick="decrementQty('${p.id}')" class="px-2.5 py-1.5 text-slate-500 hover:bg-slate-50 font-bold text-xs">-</button>
+                                    <input type="number" id="qty-input-${p.id}" value="1" min="1" class="w-full text-center font-bold text-xs focus:outline-none [appearance:textfield] [&::-webkit-outer-spin-button]:appearance-none [&::-webkit-inner-spin-button]:appearance-none">
+                                    <button onclick="incrementQty('${p.id}')" class="px-2.5 py-1.5 text-slate-500 hover:bg-slate-50 font-bold text-xs">+</button>
+                                </div>
+                                <button onclick="addToCart('${p.id}')" class="flex-1 bg-blue-900 hover:bg-blue-950 text-white font-bold py-2 rounded-xl text-xs transition flex items-center justify-center gap-1.5 shadow-sm">
+                                    <i class="fa-solid fa-plus text-[10px]"></i> Añadir
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        // Almacena temporalmente el modo de compra (unidad o caja) elegido en la tarjeta
+        let cardModes = {}; // { productId: 'unit' | 'box' }
+
+        function setProductCardMode(productId, mode) {
+            cardModes[productId] = mode;
+            const unitBtn = document.getElementById(`mode-unit-${productId}`);
+            const boxBtn = document.getElementById(`mode-box-${productId}`);
+
+            if (mode === 'unit') {
+                unitBtn.className = "w-1/2 text-[10px] font-bold py-1 rounded-md bg-white text-slate-800 shadow-sm transition";
+                boxBtn.className = "w-1/2 text-[10px] font-bold py-1 rounded-md text-slate-500 hover:text-slate-800 transition";
+            } else {
+                unitBtn.className = "w-1/2 text-[10px] font-bold py-1 rounded-md text-slate-500 hover:text-slate-800 transition";
+                boxBtn.className = "w-1/2 text-[10px] font-bold py-1 rounded-md bg-white text-slate-800 shadow-sm transition";
+            }
+        }
+
+        function incrementQty(productId) {
+            const input = document.getElementById(`qty-input-${productId}`);
+            input.value = parseInt(input.value) + 1;
+        }
+
+        function decrementQty(productId) {
+            const input = document.getElementById(`qty-input-${productId}`);
+            if (parseInt(input.value) > 1) {
+                input.value = parseInt(input.value) - 1;
+            }
+        }
+
+        function filterProducts() {
+            renderCatalog();
+        }
+
+        // --- STREAMING_CHUNK:Desarrollando lógica interactiva del carrito de compras mayorista... ---
+        // --- 9. OPERACIONES DEL CARRITO ---
+        function addToCart(productId) {
+            const product = PRODUCTS_DB.find(p => p.id === productId);
+            const mode = cardModes[productId] || 'unit';
+            const input = document.getElementById(`qty-input-${productId}`);
+            const qty = parseInt(input.value) || 1;
+
+            // Verificar si ya existe en el carrito con el mismo modo
+            const existing = cart.find(item => item.product.id === productId && item.mode === mode);
+            if (existing) {
+                existing.quantity += qty;
+            } else {
+                cart.push({ product, mode, quantity: qty });
+            }
+
+            // Notificación visual de éxito en el botón de agregar
+            showNotificationToast(`Agregado al pedido: ${qty} ${mode === 'unit' ? 'unidad(es)' : 'caja(s)'} de ${product.name}`);
+            
+            // Reset de cantidad en tarjeta
+            input.value = 1;
+            updateCartUI();
+        }
+
+        function updateCartQtyInList(index, change) {
+            cart[index].quantity += change;
+            if (cart[index].quantity <= 0) {
+                cart.splice(index, 1);
+            }
+            updateCartUI();
+        }
+
+        function removeFromCart(index) {
+            cart.splice(index, 1);
+            updateCartUI();
+        }
+
+        function clearCart() {
+            if (cart.length === 0) return;
+            cart = [];
+            updateCartUI();
+            showNotificationToast("Se vació tu cotización");
+        }
+
+        // --- 10. RECALCULAR TOTALES Y ACTUALIZAR UI ---
+        function updateCartUI() {
+            const container = document.getElementById("cart-items-container");
+            const badge = document.getElementById("cart-count-badge");
+            
+            // Actualizar Badge en Nav
+            const totalItemsCount = cart.reduce((acc, item) => acc + item.quantity, 0);
+            badge.innerText = totalItemsCount;
+
+            if (cart.length === 0) {
+                container.innerHTML = `
+                    <div class="text-center py-12 text-slate-400">
+                        <i class="fa-solid fa-basket-shopping text-4xl mb-2 text-slate-300"></i>
+                        <p class="text-sm">Tu cotización está vacía.</p>
+                        <p class="text-xs mt-1">Agrega productos del catálogo para comenzar.</p>
+                    </div>
+                `;
+                document.getElementById("summary-subtotal").innerText = "C$ 0.00";
+                document.getElementById("summary-discount").innerText = "-C$ 0.00";
+                document.getElementById("summary-total-nio").innerText = "C$ 0.00";
+                document.getElementById("summary-total-usd").innerText = "aprox. $0.00 USD";
+                
+                // Reset de barra de progreso
+                document.getElementById("discount-row").classList.add("hidden");
+                document.getElementById("discount-progress-text").innerText = "Agrega más para descuento";
+                document.getElementById("discount-progress-percent").innerText = "0%";
+                document.getElementById("discount-progress-bar").style.width = "0%";
+                return;
+            }
+
+            // Renderizar listado de items
+            container.innerHTML = cart.map((item, index) => {
+                const singlePrice = item.mode === 'unit' ? item.product.unit_price : item.product.box_price;
+                const totalItemPrice = singlePrice * item.quantity;
+                const modeLabel = item.mode === 'unit' ? 'Unid.' : 'Caja';
+                
+                return `
+                    <div class="flex items-center justify-between py-3 gap-3">
+                        <div class="flex-1 min-w-0">
+                            <h5 class="text-xs font-bold text-slate-800 truncate">${item.product.name}</h5>
+                            <span class="text-[10px] text-slate-400 flex items-center gap-1">
+                                <span class="bg-blue-50 text-blue-700 font-bold px-1 rounded text-[8px] uppercase">${modeLabel}</span>
+                                C$ ${singlePrice.toFixed(2)} c/u
+                            </span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <!-- Botonera de Cantidad -->
+                            <div class="flex items-center border border-slate-200 rounded-lg bg-white overflow-hidden">
+                                <button onclick="updateCartQtyInList(${index}, -1)" class="px-1.5 py-0.5 text-slate-500 hover:bg-slate-50 text-xs font-bold">-</button>
+                                <span class="w-8 text-center font-bold text-xs text-slate-800">${item.quantity}</span>
+                                <button onclick="updateCartQtyInList(${index}, 1)" class="px-1.5 py-0.5 text-slate-500 hover:bg-slate-50 text-xs font-bold">+</button>
+                            </div>
+                            <div class="text-right min-w-[70px]">
+                                <span class="text-xs font-bold text-slate-800 block">C$ ${totalItemPrice.toFixed(2)}</span>
+                            </div>
+                            <button onclick="removeFromCart(${index})" class="text-slate-300 hover:text-rose-500 p-1 transition">
+                                <i class="fa-solid fa-trash-can text-xs"></i>
+                            </button>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+
+            // Cálculos financieros
+            const subtotal = cart.reduce((acc, item) => {
+                const price = item.mode === 'unit' ? item.product.unit_price : item.product.box_price;
+                return acc + (price * item.quantity);
+            }, 0);
+
+            // Escala de descuentos por volumen para toda la distribuidora:
+            // > C$ 3,000 = 3% de descuento extra
+            // > C$ 7,000 = 7% de descuento extra
+            // > C$ 12,000 = 12% de descuento extra
+            let discountPercent = 0;
+            let nextTierAmount = 3000;
+            let progressPercent = 0;
+            let progressText = "";
+
+            if (subtotal >= 12000) {
+                discountPercent = 12;
+                progressPercent = 100;
+                progressText = "🚀 ¡Has alcanzado el descuento máximo mayorista!";
+            } else if (subtotal >= 7000) {
+                discountPercent = 7;
+                nextTierAmount = 12000;
+                progressPercent = ((subtotal - 7000) / (12000 - 7000)) * 100;
+                progressText = `Faltan C$ ${(12000 - subtotal).toFixed(2)} para obtener 12% de descuento`;
+            } else if (subtotal >= 3000) {
+                discountPercent = 3;
+                nextTierAmount = 7000;
+                progressPercent = ((subtotal - 3000) / (7000 - 3000)) * 100;
+                progressText = `Faltan C$ ${(7000 - subtotal).toFixed(2)} para obtener 7% de descuento`;
+            } else {
+                discountPercent = 0;
+                nextTierAmount = 3000;
+                progressPercent = (subtotal / 3000) * 100;
+                progressText = `Faltan C$ ${(3000 - subtotal).toFixed(2)} para obtener 3% de descuento`;
+            }
+
+            const discountAmount = subtotal * (discountPercent / 100);
+            const totalNIO = subtotal - discountAmount;
+            const totalUSD = totalNIO / FX_RATE_USD;
+
+            // Renderizar datos financieros
+            document.getElementById("summary-subtotal").innerText = `C$ ${subtotal.toFixed(2)}`;
+            
+            if (discountPercent > 0) {
+                document.getElementById("discount-row").classList.remove("hidden");
+                document.getElementById("discount-label").innerText = `Descuento Mayorista (${discountPercent}%)`;
+                document.getElementById("summary-discount").innerText = `-C$ ${discountAmount.toFixed(2)}`;
+            } else {
+                document.getElementById("discount-row").classList.add("hidden");
+            }
+
+            document.getElementById("summary-total-nio").innerText = `C$ ${totalNIO.toFixed(2)}`;
+            document.getElementById("summary-total-usd").innerText = `aprox. $${totalUSD.toFixed(2)} USD`;
+
+            // Actualizar barra de progreso de descuentos
+            document.getElementById("discount-progress-text").innerText = progressText;
+            document.getElementById("discount-progress-percent").innerText = `${discountPercent}%`;
+            document.getElementById("discount-progress-bar").style.width = `${progressPercent}%`;
+        }
+
+        // --- STREAMING_CHUNK:Escribiendo el creador de mensajes con formato para WhatsApp... ---
+        // --- 11. ENVIAR COTIZACIÓN POR WHATSAPP ---
+        function sendWhatsAppQuote() {
+            if (cart.length === 0) {
+                showNotificationToast("Debes agregar productos al cotizador primero.");
+                return;
+            }
+
+            const business = document.getElementById("buyer-business").value.trim() || "Particular / Pulpería No Definida";
+            const buyer = document.getElementById("buyer-name").value.trim() || "Cliente Nuevo";
+            
+            // Construcción del mensaje pre-formateado
+            let message = `*Distribuidora Rogama Nicaragua*\n`;
+            message += `_Cotización generada desde la Web_\n\n`;
+            message += `*CLIENTE:* ${buyer}\n`;
+            message += `*NEGOCIO:* ${business}\n`;
+            message += `------------------------------------\n\n`;
+
+            let subtotal = 0;
+            cart.forEach((item, index) => {
+                const singlePrice = item.mode === 'unit' ? item.product.unit_price : item.product.box_price;
+                const totalItemPrice = singlePrice * item.quantity;
+                subtotal += totalItemPrice;
+                const modeLabel = item.mode === 'unit' ? 'U' : 'Caja(s)';
+                
+                message += `${index + 1}) *${item.product.name}*\n`;
+                message += `   - Cantidad: ${item.quantity} [${modeLabel}]\n`;
+                message += `   - Precio unitario: C$ ${singlePrice.toFixed(2)}\n`;
+                message += `   - Subtotal: *C$ ${totalItemPrice.toFixed(2)}*\n\n`;
+            });
+
+            // Descuentos aplicados en el texto
+            let discountPercent = 0;
+            if (subtotal >= 12000) discountPercent = 12;
+            else if (subtotal >= 7000) discountPercent = 7;
+            else if (subtotal >= 3000) discountPercent = 3;
+
+            const discountAmount = subtotal * (discountPercent / 100);
+            const totalNIO = subtotal - discountAmount;
+
+            message += `------------------------------------\n`;
+            message += `*SUBTOTAL:* C$ ${subtotal.toFixed(2)}\n`;
+            if (discountPercent > 0) {
+                message += `*DESCUENTO APLICADO (${discountPercent}%):* -C$ ${discountAmount.toFixed(2)}\n`;
+            }
+            message += `*TOTAL ESTIMADO:* *C$ ${totalNIO.toFixed(2)}*\n\n`;
+            message += `📢 _Por favor, confírmenme disponibilidad de stock para coordinar retiro o el flete de despacho._`;
+
+            // Codificar el texto para la URL de WhatsApp
+            const encodedText = encodeURIComponent(message);
+            // Número oficial ficticio de soporte de la Distribuidora
+            const whatsappNumber = "50588887777";
+            const whatsappUrl = `https://api.whatsapp.com/send?phone=${whatsappNumber}&text=${encodedText}`;
+
+            // Abrir la ventana para que se envíe el chat de cotización
+            window.open(whatsappUrl, '_blank');
+        }
+
+        // --- STREAMING_CHUNK:Programando la lógica de la calculadora de fletes de envío nacional... ---
+        // --- 12. LÓGICA DE ENVÍOS / CALCULADORA ---
+        function renderShippingDropdown() {
+            const dropdown = document.getElementById("shipping-dept-select");
+            dropdown.innerHTML = DEPARTMENTS.map(dept => `
+                <option value="${dept.id}">${dept.name}</option>
+            `).join('');
+        }
+
+        function calculateShipping() {
+            const deptId = document.getElementById("shipping-dept-select").value;
+            const volume = document.getElementById("shipping-volume-select").value;
+            
+            const dept = DEPARTMENTS.find(d => d.id === deptId);
+            if (!dept) return;
+
+            // Modificador de costo según volumen
+            let multiplier = 1;
+            if (volume === "bajo") multiplier = 0.7;
+            if (volume === "alto") multiplier = 1.6;
+
+            let calculatedCost = dept.baseCost * multiplier;
+            
+            // Renderizar resultados en pantalla
+            document.getElementById("ship-days").innerText = dept.days;
+            document.getElementById("ship-duration").innerText = dept.duration;
+            document.getElementById("ship-cost").innerText = `C$ ${calculatedCost.toFixed(2)}`;
+            
+            // Mensaje de umbral gratis
+            const alertText = document.getElementById("ship-free-alert");
+            alertText.innerText = `¡Gratis en compras mayores a C$ ${dept.freeThreshold}!`;
+        }
+
+        // --- STREAMING_CHUNK:Habilitando la lógica para las reseñas de los clientes e interactividad... ---
+        // --- 13. LÓGICA DE COMENTARIOS Y TESTIMONIOS ---
+        function renderReviews() {
+            const grid = document.getElementById("reviews-grid");
+            const filterValue = document.getElementById("review-star-filter").value;
+
+            const filteredReviews = REVIEWS_DB.filter(r => {
+                if (filterValue === "all") return true;
+                return r.stars === parseInt(filterValue);
+            });
+
+            if (filteredReviews.length === 0) {
+                grid.innerHTML = `
+                    <div class="col-span-full text-center py-8 bg-white rounded-2xl border border-slate-100">
+                        <i class="fa-regular fa-star-half-stroke text-slate-300 text-4xl mb-2"></i>
+                        <p class="text-sm text-slate-500">No hay opiniones de ${filterValue} estrellas aún.</p>
+                    </div>
+                `;
+                return;
+            }
+
+            grid.innerHTML = filteredReviews.map(r => {
+                let starsHTML = "";
+                for (let i = 1; i <= 5; i++) {
+                    if (i <= r.stars) {
+                        starsHTML += `<i class="fa-solid fa-star text-amber-400"></i>`;
+                    } else {
+                        starsHTML += `<i class="fa-regular fa-star text-slate-300"></i>`;
+                    }
+                }
+
+                return `
+                    <div class="bg-white p-5 rounded-2xl border border-slate-100 shadow-sm flex flex-col justify-between">
+                        <div>
+                            <div class="flex justify-between items-center mb-3">
+                                <div class="flex text-xs gap-0.5">${starsHTML}</div>
+                                <span class="text-[10px] text-slate-400 font-medium">${r.date}</span>
+                            </div>
+                            <p class="text-xs text-slate-600 italic leading-relaxed mb-4">
+                                "${r.text}"
+                            </p>
+                        </div>
+                        <div class="flex items-center gap-2 pt-3 border-t border-slate-100">
+                            <div class="bg-slate-100 h-8 w-8 rounded-full flex items-center justify-center font-bold text-xs text-blue-900 border border-slate-200">
+                                ${r.name.charAt(0)}
+                            </div>
+                            <div>
+                                <h5 class="text-xs font-bold text-slate-800">${r.name}</h5>
+                                <span class="text-[9px] text-slate-400 block">${r.location}</span>
+                            </div>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        function setNewReviewRating(rating) {
+            newReviewRating = rating;
+            for (let i = 1; i <= 5; i++) {
+                const star = document.getElementById(`star-${i}`);
+                if (i <= rating) {
+                    star.className = "fa-solid fa-star text-amber-400";
+                } else {
+                    star.className = "fa-regular fa-star text-slate-300";
+                }
+            }
+        }
+
+        function submitReview() {
+            const nameInput = document.getElementById("new-review-name");
+            const locationInput = document.getElementById("new-review-location");
+            const commentInput = document.getElementById("new-review-comment");
+
+            const name = nameInput.value.trim();
+            const location = locationInput.value.trim();
+            const text = commentInput.value.trim();
+
+            if (!name || !location || !text) {
+                showNotificationToast("Por favor, llena todos los campos para enviar tu comentario.");
+                return;
+            }
+
+            if (newReviewRating === 0) {
+                showNotificationToast("Por favor, selecciona una calificación en estrellas.");
+                return;
+            }
+
+            // Crear y añadir comentario
+            const newReview = {
+                id: REVIEWS_DB.length + 1,
+                name,
+                location,
+                stars: newReviewRating,
+                date: "Hace un momento",
+                text
+            };
+
+            REVIEWS_DB.unshift(newReview); // Agregar al inicio de la lista
+            
+            // Limpiar formulario
+            nameInput.value = "";
+            locationInput.value = "";
+            commentInput.value = "";
+            setNewReviewRating(0);
+
+            renderReviews();
+            showNotificationToast("¡Tu reseña ha sido publicada con éxito!");
+        }
+
+        // --- 14. HERRAMIENTAS AUXILIARES / PORTAPAPELES ---
+        function copyToClipboard(text) {
+            const dummy = document.createElement("textarea");
+            document.body.appendChild(dummy);
+            dummy.value = text;
+            dummy.select();
+            document.execCommand("copy");
+            document.body.removeChild(dummy);
+            showNotificationToast("Dirección copiada en tu portapapeles.");
+        }
+
+        // --- 15. ALERTA MODAL (NO ALERT) ---
+        function showNotificationToast(message) {
+            // Crear el elemento de notificación dinámicamente si no existe
+            let toast = document.getElementById("app-notification-toast");
+            if (!toast) {
+                toast = document.createElement("div");
+                toast.id = "app-notification-toast";
+                toast.className = "fixed bottom-5 right-5 z-50 bg-blue-900 text-white font-semibold text-xs md:text-sm px-5 py-3 rounded-xl shadow-2xl flex items-center gap-2 transform translate-y-20 opacity-0 transition-all duration-300 pointer-events-none";
+                document.body.appendChild(toast);
+            }
+
+            toast.innerHTML = `<i class="fa-solid fa-circle-check text-amber-400"></i> ${message}`;
+            
+            // Animación de entrada
+            toast.classList.remove("translate-y-20", "opacity-0");
+            toast.classList.add("translate-y-0", "opacity-100");
+
+            // Animación de salida después de 3.5 segundos
+            setTimeout(() => {
+                toast.classList.remove("translate-y-0", "opacity-100");
+                toast.classList.add("translate-y-20", "opacity-0");
+            }, 3500);
+        }
+
+        function subscribeAlert() {
+            showNotificationToast("¡Gracias por registrarte! Te enviaremos el catálogo PDF cada lunes.");
+        }
+    </script>
+</body>
+</html>
